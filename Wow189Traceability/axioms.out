@@ -1,0 +1,804 @@
+'Wow189Traceability.Case01.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_diam_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case02.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_bipartite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case03.WrittenOnTheWallII.GraphConjecture189.TriangleCase.conjecture189_of_triangle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case04.WrittenOnTheWallII.GraphConjecture189.FourCycleCase.conjecture189_of_four_cycle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case05.WrittenOnTheWallII.GraphConjecture189.InducedMatchingCase.conjecture189_of_no_induced_two_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case06.WrittenOnTheWallII.GraphConjecture189.ExteriorIndependenceCase.conjecture189_of_independence_at_most_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case07.WrittenOnTheWallII.GraphConjecture189.DetourOrderCase.conjecture189_of_order_and_second_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case08.WrittenOnTheWallII.GraphConjecture189.OddEdgeCase.conjecture189_of_edge_on_no_odd_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case09.WrittenOnTheWallII.GraphConjecture189.EdgeParityCase.conjecture189_of_edge_tie_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case10.WrittenOnTheWallII.GraphConjecture189.BlockGraphCase.conjecture189_of_block_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case11.WrittenOnTheWallII.GraphConjecture189.PendantCase.conjecture189_of_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case12.WrittenOnTheWallII.GraphConjecture189.LongestPathCases.conjecture189_of_degree_sum_ge_card_sub_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case13.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_traceable_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case14.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_path_missing_at_most_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case15.WrittenOnTheWallII.GraphConjecture189.CutEndpointCase.longest_path_endpoints_cover_vertex_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case16.WrittenOnTheWallII.GraphConjecture189.exists_longer_path_of_biclique_exterior_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case17.WrittenOnTheWallII.GraphConjecture189.ExteriorOrder.longer_path_of_small_exterior_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case18.WrittenOnTheWallII.GraphConjecture189.CriticalPackingCase.longer_path_or_quadratic_length_of_critical_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case20.Wow189HighDistance.high_pair_distance_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case21.Wow189Separator.components_after_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case22.Wow189CutVertex.traceable_of_cut_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case23.Wow189FarWitness.distance_le_four_of_second_degree_le_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case25.Wow189PathContacts.traceable_of_independent_high_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case26.Wow189OddCycle.bare_odd_cycle_spans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Case27.Wow189Antipodes.regular_boundary_partners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.degree_add_degree_ge_of_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.disjoint_distEven_neighborFinset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.distEven_add_degree_eq_card_of_dist_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.distEven_add_degree_le_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.distEven_le_of_max_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.exists_min_vertex_and_secondSmallestDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M001.WrittenOnTheWallII.GraphConjecture189.secondSmallestDegree_le_max_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M002.WrittenOnTheWallII.GraphConjecture189.dist_eq_one_add_dist_across_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M002.WrittenOnTheWallII.GraphConjecture189.exists_adj_in_component_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M002.WrittenOnTheWallII.GraphConjecture189.mem_support_of_not_reachable_induce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M002.WrittenOnTheWallII.GraphConjecture189.no_three_components_after_vertex_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.adj_mem_support_of_longest_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.adj_mem_support_of_longest_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.exists_adj_mem_notMem_of_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.exists_hamiltonian_path_of_ore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.exists_longest_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.isPath_length_lt_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.longest_path_degree_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.longest_path_length_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.no_cycle_spanning_longest_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M003.WrittenOnTheWallII.GraphConjecture189.split_path_cross_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M004.WrittenOnTheWallII.GraphConjecture189.not_unique_pendant_outside_longest_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M004.WrittenOnTheWallII.GraphConjecture189.path_getVert_inj' depends on axioms: [propext,
+ Quot.sound]
+'Wow189Traceability.Core.M004.WrittenOnTheWallII.GraphConjecture189.path_rotate_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M004.WrittenOnTheWallII.GraphConjecture189.path_rotate_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M005.WrittenOnTheWallII.GraphConjecture189.first_edge_separated_of_missed_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M006.WrittenOnTheWallII.GraphConjecture189.degree_lt_second_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M006.WrittenOnTheWallII.GraphConjecture189.distEven_ge_degree_add_two_of_isolated_outside_longest_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M006.WrittenOnTheWallII.GraphConjecture189.unique_omission_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M007.WrittenOnTheWallII.GraphConjecture189.exchange_path_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M007.WrittenOnTheWallII.GraphConjecture189.no_two_step_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M007.WrittenOnTheWallII.GraphConjecture189.shorter_path_through_omitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M008.WrittenOnTheWallII.GraphConjecture189.no_consecutive_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M008.WrittenOnTheWallII.GraphConjecture189.twice_degree_le_second_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M009.WrittenOnTheWallII.GraphConjecture189.exterior_even_and_contacts_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M009.WrittenOnTheWallII.GraphConjecture189.exterior_even_le_exterior_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M010.WrittenOnTheWallII.GraphConjecture189.no_exterior_edge_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M010.WrittenOnTheWallII.GraphConjecture189.no_two_step_contacts_of_two_omissions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M011.WrittenOnTheWallII.GraphConjecture189.second_le_two_of_two_omissions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M011.WrittenOnTheWallII.GraphConjecture189.twice_contacts_add_one_le_distEven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M011.WrittenOnTheWallII.GraphConjecture189.twice_degree_le_second_add_two_of_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M012.WrittenOnTheWallII.GraphConjecture189.dist_succ_of_attached_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M012.WrittenOnTheWallII.GraphConjecture189.even_of_two_step_nonedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M012.WrittenOnTheWallII.GraphConjecture189.impossible_degree_two_missed_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M012.WrittenOnTheWallII.GraphConjecture189.two_vertices_to_each_end_of_missed_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M013.WrittenOnTheWallII.GraphConjecture189.not_exactly_two_omissions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M014.WrittenOnTheWallII.GraphConjecture189.contacts_add_three_le_distEven_of_ordered_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M014.WrittenOnTheWallII.GraphConjecture189.contacts_and_exterior_even_le_of_ordered_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M014.WrittenOnTheWallII.GraphConjecture189.no_exterior_edge_skip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M014.WrittenOnTheWallII.GraphConjecture189.no_two_attached_off_path_component_of_card_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M014.WrittenOnTheWallII.GraphConjecture189.no_two_attachments_of_isolated_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M015.WrittenOnTheWallII.GraphConjecture189.card_le_closed_degree_mul_even_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M015.WrittenOnTheWallII.GraphConjecture189.card_le_nine_of_second_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M016.WrittenOnTheWallII.GraphConjecture189.exterior_component_leaf_degree_lt_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M016.WrittenOnTheWallII.GraphConjecture189.no_tree_exterior_component_of_second_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M017.WrittenOnTheWallII.GraphConjecture189.no_single_attachment_off_path_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M018.WrittenOnTheWallII.GraphConjecture189.common_neighbors_of_nonadjacent_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M019.WrittenOnTheWallII.GraphConjecture189.four_cycle_free_branch_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M019.WrittenOnTheWallII.GraphConjecture189.second_le_three_of_four_cycle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M020.WrittenOnTheWallII.GraphConjecture189.exterior_path_length_le_contact_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M021.WrittenOnTheWallII.GraphConjecture189.dominates_of_longest_length_le_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M022.WrittenOnTheWallII.GraphConjecture189.two_le_degree_of_missed_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M022.WrittenOnTheWallII.GraphConjecture189.unique_omission_size_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M023.WrittenOnTheWallII.GraphConjecture189.longest_path_omission_alternatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M024.WrittenOnTheWallII.GraphConjecture189.even_cover_of_no_separated_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M025.WrittenOnTheWallII.GraphConjecture189.no_isolated_exterior_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M026.WrittenOnTheWallII.GraphConjecture189.exists_high_attachment_in_exterior_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M026.WrittenOnTheWallII.GraphConjecture189.second_le_degree_of_missed_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M027.WrittenOnTheWallII.GraphConjecture189.endpoint_degree_sum_add_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M027.WrittenOnTheWallII.GraphConjecture189.unique_omission_degree_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M028.WrittenOnTheWallII.GraphConjecture189.leaf_next_to_high_contact_of_no_short_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M029.WrittenOnTheWallII.GraphConjecture189.twice_second_le_length_of_nonleaf_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M030.WrittenOnTheWallII.GraphConjecture189.length_lt_twice_second_of_missed_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M030.WrittenOnTheWallII.GraphConjecture189.no_boundary_confined_to_leaf_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M031.WrittenOnTheWallII.GraphConjecture189.card_add_twice_even_eq_le_of_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M031.WrittenOnTheWallII.GraphConjecture189.card_le_of_adj_no_equidistant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M031.WrittenOnTheWallII.GraphConjecture189.card_ne_add_twice_even_eq_le_distEven_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M031.WrittenOnTheWallII.GraphConjecture189.dist_le_dist_add_one_of_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M032.WrittenOnTheWallII.GraphConjecture189.exists_short_cycle_at_high_attachment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M033.WrittenOnTheWallII.GraphConjecture189.second_le_two_of_four_cycle_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M034.WrittenOnTheWallII.GraphConjecture189.exists_missed_second_neighbor_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M035.WrittenOnTheWallII.GraphConjecture189.bipartite_of_triangle_free_of_three_le_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M035.WrittenOnTheWallII.GraphConjecture189.transfer_neighbor_on_induced_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M036.WrittenOnTheWallII.GraphConjecture189.triangle_at_contact_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M037.WrittenOnTheWallII.GraphConjecture189.equal_contacts_of_exterior_even_ge_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M038.WrittenOnTheWallII.GraphConjecture189.far_even_contact_budget_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M039.WrittenOnTheWallII.GraphConjecture189.exists_triangle_at_high_exterior_attachment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M039.WrittenOnTheWallII.GraphConjecture189.exterior_triangle_on_each_high_attachment_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M040.WrittenOnTheWallII.GraphConjecture189.unique_gateway_of_triangle_free_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M041.WrittenOnTheWallII.GraphConjecture189.no_mixed_successor_chord_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M042.ExteriorGapMidpoint.distinct_components_of_consecutive_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M042.ExteriorGapMidpoint.other_component_at_high_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M042.ExteriorGapMidpoint.smaller_component_of_two_step_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M042.ExteriorGapMidpoint.swap_midpoint_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M043.ExteriorCore.exists_spaced_exterior_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M044.ComponentFlanks.contact_sep_of_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M044.ComponentFlanks.exists_path_in_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M044.ComponentFlanks.no_adj_pred_of_component_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M044.ComponentFlanks.no_adj_succ_of_component_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M045.OmissionCycles.short_odd_cycles_at_each_unique_omission_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M046.OmissionBlocks.closed_blocks_le_degree_of_unique_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M047.ContactChords.exists_chord_across_unique_omission_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M048.TwoContactOrder.two_contact_order_and_block_sizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M049.TwoContactPaths.no_separated_sides_of_degree_two_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M050.UniqueOmissionNoBalance.card_eq_length_add_two_of_single_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M050.UniqueOmissionNoBalance.no_balanced_edge_of_single_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M051.OmissionConnectivity.connected_away_from_degree_two_omission' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M052.ExteriorDepth.core_contact_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M052.ExteriorDepth.core_root_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Core.M052.ExteriorDepth.rooted_exterior_path_margins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M053.ExteriorContactBudget.flank_and_new_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M053.ExteriorContactBudget.inherits_contacts_at_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M054.CriticalExterior.critical_component_inherits_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M054.CriticalExterior.missed_component_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M055.OmissionFarTies.contact_misses_radius_two_in_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M055.OmissionFarTies.far_odd_ties_at_every_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M056.DetourDeficit.longest_path_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M057.BoundaryEvenCover.order_le_of_critical_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M057.BoundaryEvenCover.order_le_of_universal_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M057.BoundaryEvenCover.shortest_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M058.ExteriorCliquePacking.clique_traversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M058.ExteriorCliquePacking.packed_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M059.ExteriorPrivateContacts.two_private_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M060.CriticalContactSeparator.no_separated_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M061.CriticalContactRadius.contact_second_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M061.CriticalContactRadius.critical_triangle_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M061.CriticalContactRadius.radius_three_of_full_second_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M062.ExteriorChordDetour.chord_pays_for_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M062.ExteriorChordDetour.clique_chord_offsets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M063.ExteriorTwoGates.third_layer_two_gates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M064.ExteriorEndpointLoss.endpoint_chord_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M064.ExteriorEndpointLoss.endpoint_degree_packing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M065.ExteriorGateReservations.reserve_at_every_gate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M065.ExteriorGateReservations.saturated_positions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M066.ExteriorUniversalDetour.no_saturated_universal_detour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M067.StrictExteriorOrder.strict_component_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Core.M068.ExteriorIndependence.extend_across_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M001.WrittenOnTheWallII.GraphConjecture189.degree_bound_at_radius_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.chain_of_zero' depends on axioms: [propext]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.cone_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.count_pair' depends on axioms: [propext, Quot.sound]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.degree_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.list_of_some' depends on axioms: [propext]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.ore_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M002.Wow189Ore.rooted_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M002.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_radius_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M002.WrittenOnTheWallII.GraphConjecture189.sigma_le_max_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M002.WrittenOnTheWallII.GraphConjecture189.traceable_of_degree_bound_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M003.Wow189Geodesic.end_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M004.EvenDistanceBounds.distEven_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M004.EvenDistanceBounds.even_pos_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M004.EvenDistanceBounds.odd_card_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M004.EvenDistanceBounds.sphere_two_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M005.Wow189Cut.cross_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M005.Wow189Cut.outside_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M006.Wow189Cut.branch_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M006.Wow189Cut.cross_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M006.Wow189Cut.exclude_two_high_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M006.Wow189Cut.high_branch_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M006.Wow189Cut.no_three_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M006.Wow189Cut.outside_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M007.Wow189Induced.traceable_induced_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M008.RelativeOre.path_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M008.Wow189Bulk.traceable_of_many_centres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M008.Wow189Bulk.traceable_of_many_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M009.Wow189RootedSide.rooted_side_of_ore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M009.Wow189RootedSide.side_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M009.Wow189RootedSide.traceable_clique_ore_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M011.Wow189TwoSides.card_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M011.Wow189TwoSides.closed_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M011.Wow189TwoSides.side_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M011.Wow189TwoSides.two_branches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M011.Wow189TwoSides.two_side_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M012.Wow189CutEquality.high_side_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M012.Wow189CutEquality.tight_side_degree_of_low_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M013.Wow189DistantEdge.endpoint_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M013.Wow189DistantEdge.reverse_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M013.Wow189DistantEdge.rotate_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M014.Wow189DistantEdge.endpoint_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M014.Wow189DistantEdge.reverse_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M014.Wow189DistantEdge.rotate_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M015.Wow189DistantEdge.dominates_of_degree_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M015.Wow189DistantEdge.join_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M015.Wow189DistantEdge.remove_distant_edge_at_degree_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M015.Wow189DistantEdge.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M016.Wow189Pinned.degree_some_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M016.Wow189Pinned.leaf_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M016.Wow189Pinned.pinned_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M017.Wow189Contacts.distinct_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M017.Wow189Contacts.exceptional_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M018.Wow189CliqueRoute.rooted_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M019.Wow189CliqueRoute.rooted_route' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M019.Wow189CutRoot.rooted_submax_branch_of_deficient_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M020.Wow189BoundaryOrder.traceable_at_boundary_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M020.Wow189BoundaryOrder.traceable_of_distant_high_boundary_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M020.Wow189BoundaryOrder.traceable_of_high_vertices_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M020.Wow189BoundaryOrder.traceable_of_ore_except_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M021.Wow189BoundaryOrder.traceable_at_boundary_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M021.Wow189BoundaryOrder.traceable_of_distant_high_boundary_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M021.Wow189BoundaryOrder.traceable_of_high_vertices_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M021.Wow189BoundaryOrder.traceable_of_ore_except_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.diameter_four_of_no_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.five_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.forbidden_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.near_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.shortest_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.six_geodesic_midpoint_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.sum_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M022.Wow189Five.sum_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M023.Wow189Five.diameter_le_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M024.Wow189FiveLow.far_pair_low_vertex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M024.Wow189FiveLow.five_geodesic_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M024.Wow189FiveLow.low_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.Geodesic.M025.Wow189FiveFar.low_far_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M025.Wow189FiveFar.low_far_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M026.Wow189EvenSpheres.degree_add_sphere_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M026.Wow189EvenSpheres.low_far_degree_add_sphere_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M026.Wow189EvenSpheres.sphere_two_four_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M027.Wow189FiveFar.low_far_neighbor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M027.Wow189FiveFar.low_far_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M028.Wow189EvenSpheres.degree_add_sphere_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M028.Wow189EvenSpheres.low_far_degree_add_sphere_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M028.Wow189EvenSpheres.sphere_two_four_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M029.Wow189FiveInterval.exclude_low_at_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M029.Wow189FiveInterval.interval_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M029.Wow189FiveInterval.low_profile_of_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M029.Wow189FiveInterval.no_low_interior_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M029.Wow189FiveInterval.no_low_interior_five_strong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M029.Wow189FiveInterval.singleton_middle_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M030.Wow189ThinLayer.eccentric_low_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M030.Wow189ThinLayer.two_le_internal_sphere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M031.Wow189FarLayer.far_layer_internal_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M031.Wow189FarLayer.far_layer_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M031.Wow189FarLayer.near_layer_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M032.Wow189FiveInterval.exclude_low_at_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M032.Wow189FiveInterval.interval_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M032.Wow189FiveInterval.low_profile_of_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M032.Wow189FiveInterval.no_low_interior_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M032.Wow189FiveInterval.no_low_interior_five_strong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M032.Wow189FiveInterval.singleton_middle_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.degree_add_far_layer_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.dist_le_four_of_ne_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.sphere_four_add_five_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.sphere_four_le_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.sphere_two_add_far_layer_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.sphere_two_lt_sphere_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.Geodesic.M033.Wow189EccentricFive.three_le_degree_of_eccentric_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.bare_odd_cycle_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.components_after_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_bipartite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_block_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_degree_sum_ge_card_sub_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.conjecture189_of_diam_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_edge_on_no_odd_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_edge_tie_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_four_cycle_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_independence_at_most_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.conjecture189_of_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_no_induced_two_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_order_and_second_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_path_missing_at_most_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.conjecture189_of_traceable_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.conjecture189_of_triangle_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.diameter_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.distance_le_four_of_second_degree_le_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.exists_longer_path_of_biclique_exterior_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.high_pair_distance_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.longer_path_of_small_exterior_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.longer_path_or_quadratic_length_of_critical_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.longest_path_endpoints_cover_vertex_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wow189Traceability.regular_boundary_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.traceable_of_cut_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wow189Traceability.traceable_of_independent_high_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

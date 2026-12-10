@@ -1,0 +1,345 @@
+{
+  "schema_version": 2,
+  "target": "Wow189Traceability",
+  "spec_module": "Challenge",
+  "discipline": "pure-math",
+  "sources_sha256": "d166c5afdf180f5791d77b494504fd81d2376d778df4dec248f5ea95efefbbb5",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "claim_id": "conjecture189_of_diam_le_two",
+      "informal_statement": "Theorem 1 (Diameter at most 2): If dist_G(u, v) <= 2 for all u, v in V(G), then G has a Hamiltonian path. (Recovers Easwar-Johari, arXiv:2609.11719, Theorem 2.3.)",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_diam_le_two",
+      "lean_statement_sha256": "c267ed58383b9ca98639b65f289779f593247492d2df29f6d10e5c3554a06602",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_diam_le_two_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_diam_le_two, and the informal claim ledger T1. Every ordered pair of vertices has distance at most two. This is the ledger’s diameter premise on a connected graph. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_diam_le_two_nonvacuous supplies the following instance. K₂ with the all-pairs distance bound."
+    },
+    {
+      "claim_id": "conjecture189_of_bipartite",
+      "informal_statement": "Theorem 2 (Bipartite graphs): If G admits a proper 2-coloring c : V(G) -> Bool (so G is bipartite), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_bipartite",
+      "lean_statement_sha256": "1ed91a5378ac2dbfb0a12a04d1a9277dfa572146576e643b9259318f96fed3d5",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_bipartite_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_bipartite, and the informal claim ledger T2. A single map to Bool assigns different values to the ends of every edge. Its two color classes give exactly the stated bipartition. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_bipartite_nonvacuous supplies the following instance. K₂ colored by the Boolean test for vertex 0."
+    },
+    {
+      "claim_id": "conjecture189_of_triangle_free",
+      "informal_statement": "Theorem 3 (Triangle-free graphs): If G has no triangles (for all x, y, t, xy in E(G) and yt in E(G) imply xt not in E(G)), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_triangle_free",
+      "lean_statement_sha256": "881907bf7be69f76b6dae72354ed2d980a53dab08491655f910d9a298462f0b0",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_triangle_free_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_triangle_free, and the informal claim ledger T3. For every two-edge walk x–y–t the ends are nonadjacent. In a simple graph, a closing edge is precisely a triangle. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_triangle_free_nonvacuous supplies the following instance. K₂ with the two-edge nonclosure condition."
+    },
+    {
+      "claim_id": "conjecture189_of_four_cycle_free",
+      "informal_statement": "Theorem 4 (C_4-free graphs): If every pair of distinct vertices x != y has at most one common neighbor (|N(x) intersect N(y)| <= 1), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_four_cycle_free",
+      "lean_statement_sha256": "787c48ab3322bd44080095d1e9c8e7e4b4206a29478012a491ee0cdd5232dca6",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_four_cycle_free_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_four_cycle_free, and the informal claim ledger T4. Each distinct pair has at most one common neighbor. Two distinct common neighbors would complete a four-cycle even if it has a chord. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_four_cycle_free_nonvacuous supplies the following instance. K₂ with the common-neighbor bound for distinct vertices."
+    },
+    {
+      "claim_id": "conjecture189_of_no_induced_two_edges",
+      "informal_statement": "Theorem 5 (2K_2-free graphs): If for any two edges zs, yt in E(G) at least one of zy, zt, sy, st is an edge of G, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_no_induced_two_edges",
+      "lean_statement_sha256": "566016fbaabd908352add2e52fde01c43582eafc002d91a66c1eec41fab5910e",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_no_induced_two_edges_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_no_induced_two_edges, and the informal claim ledger T5. For every choice of edges zs and yt, at least one of zy, zt, sy, st is present. Edges with a shared endpoint satisfy this automatically. On disjoint edges this rules out exactly an induced pair of edges. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_no_induced_two_edges_nonvacuous supplies the following instance. K₂ with the cross-edge disjunction, including shared endpoints."
+    },
+    {
+      "claim_id": "conjecture189_of_independence_at_most_three",
+      "informal_statement": "Theorem 6 (Independence number at most 3): If the independence number satisfies alpha(G) <= 3, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_independence_at_most_three",
+      "lean_statement_sha256": "637f22fee735e332b61362a9f1cecc18832cd5206cb4ef4ff4d7f9d3e4f6c3c9",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_independence_at_most_three_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_independence_at_most_three, and the informal claim ledger T6. The maximum cardinality of an independent set is at most three, with equality allowed. This is the ledger’s upper bound on the independence number. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_independence_at_most_three_nonvacuous supplies the following instance. K₂ with an upper bound on the size of its largest independent set."
+    },
+    {
+      "claim_id": "conjecture189_of_order_and_second_degree",
+      "informal_statement": "Theorem 7 (Order-degree threshold): If n <= 2 sigma(G) + 1 + min(delta(G), floor((sigma(G) + 1)/2)) where delta(G) is the minimum degree of G, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_order_and_second_degree",
+      "lean_statement_sha256": "8d828d73b08df45ecf5dfe4e3ff4de6aacb226dfbbd51b390450ea3f451a70bd",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_order_and_second_degree_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_order_and_second_degree, and the informal claim ledger T7. The vertex count is at most 2σ + 1 + min(δ, ⌊(σ+1)/2⌋), where δ is the minimum degree. Natural division by the positive literal 2 gives the ledger’s floor, including the boundary of equality. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_order_and_second_degree_nonvacuous supplies the following instance. K₂ with the order inequality. This witnesses applicability, not the strict extension beyond prior work."
+    },
+    {
+      "claim_id": "conjecture189_of_edge_on_no_odd_cycle",
+      "informal_statement": "Theorem 8 (Edge on no odd cycle): If there exists an edge uv in E(G) such that every cycle starting along u -> v has even length, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_edge_on_no_odd_cycle",
+      "lean_statement_sha256": "23862bb1a9fb603aaddbd83074d690e9f152b99724c5fd810c1aea2287c7290a",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_edge_on_no_odd_cycle_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_edge_on_no_odd_cycle, and the informal claim ledger T8. Supply adjacent u,v. Every cycle based at u whose vertex at index one is v has even edge length. A cycle through the edge can be based and oriented this way. Supplying the edge proves the ledger implication from its existence, even for an edge on no cycle. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_edge_on_no_odd_cycle_nonvacuous supplies the following instance. K₂, edge (0,1). Absence of cycles satisfies the universally quantified cycle premise."
+    },
+    {
+      "claim_id": "conjecture189_of_edge_tie_bound",
+      "informal_statement": "Theorem 9 (Edge distance-tie parity bound): If there exists an edge uv in E(G) such that |{w : dist(u,w) = dist(v,w)}| <= 2|{w : dist(u,w) = dist(v,w) and Even(dist(u,w))}| + 1 (at most one more odd-distance tie than even-distance tie), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_edge_tie_bound",
+      "lean_statement_sha256": "11fb257e129b6cf77ed09518d20192d7202308095b2c2ce153382f03e05749c0",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_edge_tie_bound_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_edge_tie_bound, and the informal claim ledger T9. Supply an edge uv for which the number of vertices equidistant from u and v is at most twice the number of even-distance ties plus one. The two filters count vertices, and parity uses the common distance. One qualifying edge suffices. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_edge_tie_bound_nonvacuous supplies the following instance. K₂, edge (0,1), with an empty tie set."
+    },
+    {
+      "claim_id": "conjecture189_of_block_graph",
+      "informal_statement": "Theorem 10 (Block graphs): If every pair of distinct nonadjacent vertices x, y is separated by some vertex c not in {x, y} (so x and y are not reachable from each other in G - c), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_block_graph",
+      "lean_statement_sha256": "cb6881a8e23dd536f71b156d60afe0cdd9100b592dee33e9b3adb173f34b75f9",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_block_graph_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_block_graph, and the informal claim ledger T10. For each distinct nonadjacent x,y there exists a third vertex c, depending on the pair, such that x cannot reach y in the induced graph on vertices other than c. Both endpoints survive the deletion. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_block_graph_nonvacuous supplies the following instance. K₂. There is no distinct nonadjacent pair requiring a separator."
+    },
+    {
+      "claim_id": "conjecture189_of_leaf",
+      "informal_statement": "Theorem 11 (Pendant vertex): If G has a vertex z of degree 1, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_leaf",
+      "lean_statement_sha256": "88347ec6ba79bd6d5d3bd4966741260ab268452d26d204ee869e6eb81baecf0c",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_leaf_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_leaf, and the informal claim ledger T11. A specified vertex has degree exactly one. Since the conclusion does not depend on which vertex was supplied, existence of a leaf suffices. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_leaf_nonvacuous supplies the following instance. K₂ with leaf 0."
+    },
+    {
+      "claim_id": "conjecture189_of_degree_sum_ge_card_sub_two",
+      "informal_statement": "Theorem 12 (Ore-type degree sum n - 2): If deg(x) + deg(y) >= n - 2 for every pair of distinct nonadjacent vertices x, y, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_degree_sum_ge_card_sub_two",
+      "lean_statement_sha256": "bb08d1ab6465f8d4a6f1ef9b92a390174333f08216b87024e06408d93a5c7eff",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_degree_sum_ge_card_sub_two_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_degree_sum_ge_card_sub_two, and the informal claim ledger T12. Every distinct nonadjacent pair has degree sum plus two at least n. Moving the two across the inequality gives the ledger’s degree-sum threshold n−2. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_degree_sum_ge_card_sub_two_nonvacuous supplies the following instance. K₂. There is no distinct nonadjacent pair requiring the degree-sum bound."
+    },
+    {
+      "claim_id": "conjecture189_of_traceable_deletion",
+      "informal_statement": "Theorem 13 (Traceable vertex deletion): If there exists a vertex z with 2deg(z) > sigma(G) such that G - z has a Hamiltonian path, then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_traceable_deletion",
+      "lean_statement_sha256": "8cf6532aa0f4d8403228e21970fa4ed8368899e7876f2b5aa870e170ce1882af",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_traceable_deletion_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_traceable_deletion, and the informal claim ledger T13. One vertex z satisfies σ < 2 deg(z), and the induced graph deleting that same z admits a Hamiltonian path. The new Hamiltonian path is in G. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_traceable_deletion_nonvacuous supplies the following instance. K₂, deleting 0. The length-zero walk at the sole surviving vertex 1 is Hamiltonian there."
+    },
+    {
+      "claim_id": "conjecture189_of_path_missing_at_most_two",
+      "informal_statement": "Theorem 14 (Path missing at most 2 vertices): If every vertex z satisfies 2deg(z) > sigma(G) and G contains a simple path of length >= n - 3 (missing at most two vertices), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.conjecture189_of_path_missing_at_most_two",
+      "lean_statement_sha256": "ea2b5742e84296598b9632416de10ce1f0912b28ad044b610dd37f7d4e075c7c",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.conjecture189_of_path_missing_at_most_two_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, conjecture189_of_path_missing_at_most_two, and the informal claim ledger T14. All vertices satisfy σ < 2 deg(z). A supplied simple walk q has n ≤ length(q)+3. Its support has length(q)+1 distinct vertices, so it misses at most two, including at small orders. The conclusion is a Hamiltonian path in G. Sanity.conjecture189_of_path_missing_at_most_two_nonvacuous supplies the following instance. K₂ with both degree checks covered by the universal bound and the length-zero walk at 0."
+    },
+    {
+      "claim_id": "longest_path_endpoints_cover_vertex_deletion",
+      "informal_statement": "Theorem 15 (Longest-path endpoint coverage): For any longest simple path p from a to b in G, any vertex c in V(G), and any x in V(G) minus {c}, x is reachable in G - c from at least one of a (with a != c) or b (with b != c).",
+      "lean_theorem": "Wow189Traceability.longest_path_endpoints_cover_vertex_deletion",
+      "lean_statement_sha256": "3cd0240afceba47775dd8a3ad82bee0f2da69f25544af9a6faed3e4048db7251",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.longest_path_endpoints_cover_vertex_deletion_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, longest_path_endpoints_cover_vertex_deletion, and the informal claim ledger T15. Take any simple p globally longest over all simple walks and both endpoints. For any c and surviving x, the graph deleting c connects x to at least one surviving endpoint of p. The survival proof is local to its disjunct. Reachability is symmetric in a simple graph. Sanity.longest_path_endpoints_cover_vertex_deletion_nonvacuous supplies the following instance. K₂ with longest path 0–1, deleted vertex 0 and surviving vertex 1."
+    },
+    {
+      "claim_id": "exists_longer_path_of_biclique_exterior_component",
+      "informal_statement": "Theorem 16 (Biclique exterior component): If a simple path p omits disjoint vertex sets L, R with |L| >= 2, |R| >= 2 such that every vertex of L has off-path neighborhood exactly R and every vertex of R has off-path neighborhood exactly L, then G has a simple path strictly longer than p.",
+      "lean_theorem": "Wow189Traceability.exists_longer_path_of_biclique_exterior_component",
+      "lean_statement_sha256": "df323270de400992a119e8f64a4e2f38aa88a74da54a16b69f247586b6519bef",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.exists_longer_path_of_biclique_exterior_component_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, exists_longer_path_of_biclique_exterior_component, and the informal claim ledger T16. For any simple p, disjoint off-path sets L,R each have size at least two and at each member the full off-path neighbor set is exactly the opposite side. There is a strictly longer simple path in G, with free endpoints. Vertices elsewhere outside p are allowed. Sanity.exists_longer_path_of_biclique_exterior_component_nonvacuous supplies the following instance. The five-vertex wheel wheel4, the length-zero path at hub 0, and rim sides {1,3} and {2,4}."
+    },
+    {
+      "claim_id": "longer_path_of_small_exterior_component",
+      "informal_statement": "Theorem 17 (Small closed exterior set): If sigma(G) >= 2 and a simple path p omits an off-path set C closed under off-path neighbors, containing an edge zw, with either |C| <= floor((sigma(G) + 1)/2) or (|C| <= floor((sigma(G) + 1)/2) + 1 and C contains two distinct nonadjacent vertices), then G has a simple path strictly longer than p.",
+      "lean_theorem": "Wow189Traceability.longer_path_of_small_exterior_component",
+      "lean_statement_sha256": "ad5581f832a29708ec057e90850b36c7d1504443e372c1a8685989133f98d751",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.longer_path_of_small_exterior_component_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, longer_path_of_small_exterior_component, and the informal claim ledger T17. Assume σ ≥ 2. A simple p misses a set C containing both ends of an edge and closed under neighbors outside p. With b = ⌊(σ+1)/2⌋, either |C| ≤ b, or |C| ≤ b+1 and C contains a distinct nonadjacent pair. Some simple path in G is strictly longer. Closure imposes no separate connectivity requirement on C. Sanity.longer_path_of_small_exterior_component_nonvacuous supplies the following instance. K₄ with path 0–1 and C = {2,3}. The witness supplies the first size disjunct."
+    },
+    {
+      "claim_id": "longer_path_or_quadratic_length_of_critical_exterior",
+      "informal_statement": "Theorem 18 (Critical exterior quadratic-length dichotomy): If a simple path p omits a closed exterior set C containing an edge with |C| = k >= 3 and 2k = sigma(G) + 2, then either G has a simple path strictly longer than p, or else (i) p.length >= k^2 + k - 2, and (ii) for every r in C with deg(r) >= sigma(G), letting S = N(r) minus C and H = G - (C union S), at least 2 vertices v in V(p) minus S lie at odd distance from r and at even distance from a unique vertex of S, and for any k indexed edges (A_i, B_i) in H (i in Fin k), there are two distinct indices i != j whose first endpoints A_i and A_j lie in the same connected component of H.",
+      "lean_theorem": "Wow189Traceability.longer_path_or_quadratic_length_of_critical_exterior",
+      "lean_statement_sha256": "48b9f9928bbf6850398358c1af11dd338d289745ff2af24140ab9218cb29ee9a",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.longer_path_or_quadratic_length_of_critical_exterior_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, longer_path_or_quadratic_length_of_critical_exterior, and the informal claim ledger T18. A simple p misses a set C closed under off-path neighbors and containing an edge. Write k = |C| ≥ 3 with 2k = σ+2. Either some simple path is strictly longer, or k²+k ≤ length(p)+2 and the following holds for every r in C of degree at least σ. Set S = N(r) minus C and let H be induced outside C and S. At least two distinct support vertices outside S are at odd distance from r and at even distance from exactly one member of S, measured in G. For every pair of maps A,B from Fin k into H with Aᵢ adjacent to Bᵢ for every i, two distinct indices have first endpoints reachable from each other in H. Repeated edges are permitted. Both assertions depend on r, while the length bound does not. Sanity.longer_path_or_quadratic_length_of_critical_exterior_nonvacuous supplies the following instance. K₅ with path 0–1, C = {2,3,4} and edge 2–3. The witness inhabits the premises only, without requiring the structural alternative to occur."
+    },
+    {
+      "claim_id": "diameter_le_five",
+      "informal_statement": "Theorem 19 (Universal diameter bound): For every pair of vertices a, b in V(G), dist_G(a, b) <= 5.",
+      "lean_theorem": "Wow189Traceability.diameter_le_five",
+      "lean_statement_sha256": "1b43e31e3be5bbdb98d9159feff5b7c208737844964d8094e1ffd23ad505d7ea",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.diameter_le_five_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, diameter_le_five, and the informal claim ledger T19. Every pair of vertices has distance at most five in G. No endpoint degree hypothesis is present. Sanity.diameter_le_five_nonvacuous supplies the following instance. K₂ with a = b = 0. The witness does not establish sharpness."
+    },
+    {
+      "claim_id": "high_pair_distance_le_four",
+      "informal_statement": "Theorem 20 (High-degree pair distance bound): For any vertices a, b in V(G) with deg(a) >= sigma(G) and deg(b) >= sigma(G), dist_G(a, b) <= 4.",
+      "lean_theorem": "Wow189Traceability.high_pair_distance_le_four",
+      "lean_statement_sha256": "fabd2648ad8c89671ecde162a6c62446a1addb5e98291e6dfedd9244ebce01f1",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.high_pair_distance_le_four_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, high_pair_distance_le_four, and the informal claim ledger T20. Every pair a,b satisfying deg(a) ≥ σ and deg(b) ≥ σ has distance at most four. The type permits equal endpoints and degrees equal to σ. Sanity.high_pair_distance_le_four_nonvacuous supplies the following instance. K₂ with a = b = 0 and both endpoint degree proofs."
+    },
+    {
+      "claim_id": "components_after_deletion",
+      "informal_statement": "Theorem 21 (Vertex-deletion component bound): For every vertex v in V(G), deleting v leaves at most 2 connected components in G - v.",
+      "lean_theorem": "Wow189Traceability.components_after_deletion",
+      "lean_statement_sha256": "79dd3e9e83d5bb060fc2cbf88194373f663402bd412822265dde10e4c3fed112",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.components_after_deletion_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, components_after_deletion, and the informal claim ledger T21. For every v, the number of connected components of the induced graph on the surviving vertices is at most two. The component type is a quotient of a finite vertex subtype. Sanity.components_after_deletion_nonvacuous supplies the following instance. K₂ with the vertex 0 designated for deletion."
+    },
+    {
+      "claim_id": "traceable_of_cut_vertex",
+      "informal_statement": "Theorem 22 (Cut vertex): If there exists a vertex v in V(G) such that G - v has at least 2 connected components, then G has a Hamiltonian path. (Recovers the non-2-connected theorem of Easwar-Johari, arXiv:2609.11719, Theorem 5.11.)",
+      "lean_theorem": "Wow189Traceability.traceable_of_cut_vertex",
+      "lean_statement_sha256": "e8082530ccaadc113d62a2c43605d9df88f31bd92dc04981f6da3ac14e7325ba",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.traceable_of_cut_vertex_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, traceable_of_cut_vertex, and the informal claim ledger T22. The existence of one vertex whose deletion leaves at least two components implies that G has a Hamiltonian path. Connectedness before deletion makes this a cut vertex. Sanity.traceable_of_cut_vertex_nonvacuous supplies the following instance. The three-vertex path path3 with middle vertex 1 removed. Vertices 0 and 2 represent different components."
+    },
+    {
+      "claim_id": "distance_le_four_of_second_degree_le_eight",
+      "informal_statement": "Theorem 23 (Diameter <= 4 for 2-connected graphs with sigma <= 8): If G - v has at most 1 connected component for every v in V(G) and sigma(G) <= 8, then dist_G(a, b) <= 4 for all a, b in V(G).",
+      "lean_theorem": "Wow189Traceability.distance_le_four_of_second_degree_le_eight",
+      "lean_statement_sha256": "1c9710efc8bc0d5f3cb55e0802b49861aa4f29df2664ee8da58400ae466993c7",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.distance_le_four_of_second_degree_le_eight_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, distance_le_four_of_second_degree_le_eight, and the informal claim ledger T23. If every single-vertex deletion has at most one component and σ ≤ 8, every pair has distance at most four in G. The ledger’s explicit deletion test includes order two, even though some conventions for “2-connected” require at least three vertices. Sanity.distance_le_four_of_second_degree_le_eight_nonvacuous supplies the following instance. K₂ with a = b = 0. Both single-vertex deletions have a singleton survivor."
+    },
+    {
+      "claim_id": "traceable_of_independent_high_exterior",
+      "informal_statement": "Theorem 24 (Independent high-degree exterior): If p is a simple path (represented as a duplicate-free list adjacent along G) whose complement V(G) minus p is an independent set and every vertex outside p has degree at least sigma(G), then G has a Hamiltonian path.",
+      "lean_theorem": "Wow189Traceability.traceable_of_independent_high_exterior",
+      "lean_statement_sha256": "71890e8fdf9edd21df87daaaddc651d959bb8169fcabb0bd32ce8821045684c8",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.traceable_of_independent_high_exterior_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, traceable_of_independent_high_exterior, and the informal claim ledger T24. A duplicate-free list with adjacent consecutive entries has an independent complement, and every vertex in that complement has degree at least σ. Then G has a Hamiltonian path. The low-degree vertices must all be on the list, which can also contain high-degree vertices. The result existentially binds a fresh walk with no requirement to retain the list in order. Sanity.traceable_of_independent_high_exterior_nonvacuous supplies the following instance. K₂ with the list [0,1]. Both conditions on the empty exterior hold."
+    },
+    {
+      "claim_id": "bare_odd_cycle_spans",
+      "informal_statement": "Theorem 26 (Spanning bare odd cycle; label 25 unused): If x : Z -> V(G) is a (2k+1)-periodic sequence injective on every window of 2k+1 consecutive integers such that each consecutive edge x(i)x(i+1) lies in no triangle and x(i) is never adjacent to x(i+3), then x is surjective onto V(G).",
+      "lean_theorem": "Wow189Traceability.bare_odd_cycle_spans",
+      "lean_statement_sha256": "48c32d91991a56d9c4c3037494467a576002e96f1fccb2e67e1d07a16c8474ea",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.bare_odd_cycle_spans_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, bare_odd_cycle_spans, and the informal claim ledger T26. For a natural k and an integer-indexed sequence with period m = 2k+1, unequal indices less than one period apart have different images. Consecutive images are adjacent with no common neighbor, and images three positions apart are nonadjacent. Then every vertex is some x(i). The strict window avoids comparing a position with its periodic copy. Sanity.bare_odd_cycle_spans_nonvacuous supplies the following instance. The cycle cycZ 5 with k = 2 and x the integer cast into ZMod 5."
+    },
+    {
+      "claim_id": "regular_boundary_partners",
+      "informal_statement": "Theorem 27 (Regular boundary antipodes): If n = 2 sigma(G) + 2 and G is sigma(G)-regular (for all v, deg(v) = sigma(G)), then for every vertex v in V(G) there exists w in V(G) whose closed neighborhood {w} union N(w) equals the exact complement of {v} union N(v).",
+      "lean_theorem": "Wow189Traceability.regular_boundary_partners",
+      "lean_statement_sha256": "71b7a0e27905649de1390694438b38fda689fd4f02435867a7d24570f45427c0",
+      "nonvacuous_witness": "Wow189Traceability.Sanity.regular_boundary_partners_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Challenge.lean, regular_boundary_partners, and the informal claim ledger T27. At order exactly 2σ+2 with every degree equal to σ, each given v has some w whose closed neighborhood equals the complement of v’s closed neighborhood in the full vertex set. Equality uses insertion of the center on both sides and asserts existence without uniqueness. Sanity.regular_boundary_partners_nonvacuous supplies the following instance. The cycle cycZ 6 with the regularity and order equalities and vertex 0."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "Wow189Traceability.conjecture189_of_order_and_second_degree",
+      "justification": "Challenge.lean, conjecture189_of_order_and_second_degree (receipt.json, spec_footguns). Both operands are naturals. The denominator is the literal 2, hence positive, so (σ+1)/2 returns the floor used inside the minimum with δ in the informal claim ledger T7."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "Wow189Traceability.longer_path_of_small_exterior_component",
+      "justification": "Challenge.lean, longer_path_of_small_exterior_component (receipt.json, spec_footguns). Both size branches use natural division of σ+1 by the positive literal 2. The second branch adds one after taking the floor and requires a distinct nonadjacent pair. The separate premise 2 ≤ σ agrees with the informal claim ledger T17."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "Wow189Traceability.components_after_deletion",
+      "justification": "Challenge.lean, components_after_deletion (receipt.json, spec_footguns). After any deletion the vertex subtype is finite and its reachability quotient is finite. Nat.card therefore counts components in the ≤ 2 conclusion. Nontriviality ensures a survivor, as in the informal claim ledger T21."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "Wow189Traceability.distance_le_four_of_second_degree_le_eight",
+      "justification": "Challenge.lean, distance_le_four_of_second_degree_le_eight (receipt.json, spec_footguns). For every deletion the components are a quotient of the finite surviving subtype, so the infinite-type zero of Nat.card cannot satisfy the ≤ 1 premise spuriously. At least one vertex survives and the surviving graph may be a singleton. The distance in the conclusion is in connected G (the informal claim ledger T23)."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "Wow189Traceability.traceable_of_cut_vertex",
+      "justification": "Challenge.lean, traceable_of_cut_vertex (receipt.json, spec_footguns). For the existentially chosen v the surviving vertex subtype and its quotient into components are finite. Thus 2 ≤ Nat.card certifies an actual split, as in the informal claim ledger T22 and Sanity.traceable_of_cut_vertex_nonvacuous."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SimpleGraph.degreeSequence",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Core Definitions: nondecreasing vertex-degree sequence of a finite simple graph, with multiplicity.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean and Defs.lean, SimpleGraph.degreeSequence, map Finset.univ.val before sorting. The degree API takes finite vertex data and decidable adjacency. Decidability is representation data available classically. The empty list and repeated entries behave as specified. Sanity.sanity_pos_k3_degreeSequence gives [2,2,2]."
+    },
+    {
+      "decl": "SimpleGraph.secondSmallestDegree",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Core Definitions: the second entry by rank in the sorted degree sequence, with the stated small-order convention.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean and Defs.lean, SimpleGraph.secondSmallestDegree, apply getD 1 0. This agrees with the ledger even on lists with fewer than two entries. Every compared theorem has Nontrivial and Fintype, so the second entry exists. Sanity.secondSmallestDegree_mem justifies that it is a vertex degree in this domain."
+    },
+    {
+      "decl": "SimpleGraph.distEven",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, Core Definitions: number of vertices at even shortest-path distance from the base vertex, including distance zero.",
+      "restrictions": [
+        "On disconnected inputs an unreachable vertex has natural distance zero and contributes to the even count. The intended shortest-path interpretation applies to connected graphs."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "restriction_excerpts": [
+        "An unreachable vertex gets Mathlib's default `ℕ` distance `0` from `SimpleGraph.dist`, so on a\ndisconnected graph it counts as even; every theorem here assumes `G.Connected`."
+      ],
+      "fidelity": "qualified",
+      "notes": "Challenge.lean discloses the qualification at SimpleGraph.distEven. Defs.lean uses the same full-universe filter. Every compared theorem supplies G.Connected, so all distances used for parity are between reachable vertices. Sanity.sanity_pos_distEven_pos accounts for the base vertex. See also formalization.yaml, fidelity.divergences."
+    }
+  ],
+  "external_hypotheses": [],
+  "scope": {
+    "summary": "The comparison covers 26 compared theorems, 3 definitions, 3 domain-model checks, 5 footgun sign-offs, and 26 kernel-bound non-vacuity witnesses. Theorems T1–T24, T26 and T27 match the ledger on finite connected simple graphs of order at least two satisfying the even-distance bound. The general conjecture remains open (the informal claim ledger, README.md, formalization.yaml).",
+    "disclosures": [
+      "The computation ban was observed. Evidence consists of staged text, digests and supplied proof-receipt fields. No graph search, enumeration, simulation, numerical experiment or arithmetic replay was performed.",
+      "Lean was neither built nor run during this audit. Kernel status and witness bindings are attributed to receipt.json, mode static_preflight_over_prior_kernel_receipt."
+    ]
+  },
+  "shipped_source_files": 131
+}

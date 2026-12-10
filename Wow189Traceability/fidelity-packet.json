@@ -1,0 +1,200 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SimpleGraph.degreeSequence",
+      "type": "{α : Type u_1} → [Fintype α] → (G : SimpleGraph α) → [DecidableRel G.Adj] → List ℕ",
+      "value": "fun {α : Type u_1} [Fintype α] (G : SimpleGraph α) [DecidableRel G.Adj] =>\n  (Multiset.map (fun (v : α) => G.degree v) Finset.univ.val).sort fun (x1 x2 : ℕ) => x1 ≤ x2"
+    },
+    {
+      "kind": "def",
+      "name": "SimpleGraph.distEven",
+      "type": "{α : Type u_1} → [Fintype α] → SimpleGraph α → α → ℕ",
+      "value": "fun {α : Type u_1} [Fintype α] (G : SimpleGraph α) (v : α) => {w : α | Even (G.dist v w)}.card"
+    },
+    {
+      "kind": "def",
+      "name": "SimpleGraph.secondSmallestDegree",
+      "type": "{α : Type u_1} → [Fintype α] → (G : SimpleGraph α) → [DecidableRel G.Adj] → ℕ",
+      "value": "fun {α : Type u_1} [Fintype α] (G : SimpleGraph α) [DecidableRel G.Adj] => G.degreeSequence.getD 1 0"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Wow189Traceability.components_after_deletion",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Wow189Traceability.conjecture189_of_order_and_second_degree",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Wow189Traceability.distance_le_four_of_second_degree_le_eight",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "Wow189Traceability.longer_path_of_small_exterior_component",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Wow189Traceability.traceable_of_cut_vertex",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "Wow189Traceability.bare_odd_cycle_spans",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ {k : ℕ} (x : ℤ → V), (∀ (i : ℤ), x (i + (2 * ↑k + 1)) = x i) → (∀ (i j : ℤ), i < j → j < i + (2 * ↑k + 1) → x i ≠ x j) → (∀ (i : ℤ), G.Adj (x i) (x (i + 1)) ∧ ∀ (w : V), G.Adj (x i) w → ¬G.Adj (x (i + 1)) w) → (∀ (i : ℤ), ¬G.Adj (x i) (x (i + 3))) → Function.Surjective x",
+      "statement_sha256": "48c32d91991a56d9c4c3037494467a576002e96f1fccb2e67e1d07a16c8474ea",
+      "statement_typed": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ {k : ℕ} (x : ℤ → V), (∀ (i : ℤ), x (i + (2 * (↑k : ℤ) + 1)) = x i) → (∀ (i j : ℤ), i < j → j < i + (2 * (↑k : ℤ) + 1) → x i ≠ x j) → (∀ (i : ℤ), G.Adj (x i) (x (i + 1)) ∧ ∀ (w : V), G.Adj (x i) w → ¬G.Adj (x (i + 1)) w) → (∀ (i : ℤ), ¬G.Adj (x i) (x (i + 3))) → Function.Surjective x"
+    },
+    {
+      "name": "Wow189Traceability.components_after_deletion",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ (v : V), Nat.card (SimpleGraph.induce {w : V | w ≠ v} G).ConnectedComponent ≤ 2",
+      "statement_sha256": "79dd3e9e83d5bb060fc2cbf88194373f663402bd412822265dde10e4c3fed112"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_bipartite",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∃ (c : α → Bool), ∀ (u v : α), G.Adj u v → c u ≠ c v) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "1ed91a5378ac2dbfb0a12a04d1a9277dfa572146576e643b9259318f96fed3d5"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_block_graph",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (x y : α), x ≠ y → ¬G.Adj x y → ∃ (c : α) (hx : x ≠ c) (hy : y ≠ c), ¬(SimpleGraph.induce {v : α | v ≠ c} G).Reachable ⟨x, hx⟩ ⟨y, hy⟩) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "cb6881a8e23dd536f71b156d60afe0cdd9100b592dee33e9b3adb173f34b75f9"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_degree_sum_ge_card_sub_two",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (x y : α), x ≠ y → ¬G.Adj x y → Fintype.card α ≤ G.degree x + G.degree y + 2) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "bb08d1ab6465f8d4a6f1ef9b92a390174333f08216b87024e06408d93a5c7eff"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_diam_le_two",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (u v : α), G.dist u v ≤ 2) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "c267ed58383b9ca98639b65f289779f593247492d2df29f6d10e5c3554a06602"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_edge_on_no_odd_cycle",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ {u v : α}, G.Adj u v → (∀ (c : G.Walk u u), c.IsCycle → c.getVert 1 = v → Even c.length) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "23862bb1a9fb603aaddbd83074d690e9f152b99724c5fd810c1aea2287c7290a"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_edge_tie_bound",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ {u v : α}, G.Adj u v → {w : α | G.dist u w = G.dist v w}.card ≤ 2 * {w : α | G.dist u w = G.dist v w ∧ Even (G.dist u w)}.card + 1 → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "11fb257e129b6cf77ed09518d20192d7202308095b2c2ce153382f03e05749c0"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_four_cycle_free",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (x y : α), x ≠ y → (G.neighborFinset x ∩ G.neighborFinset y).card ≤ 1) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "787c48ab3322bd44080095d1e9c8e7e4b4206a29478012a491ee0cdd5232dca6"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_independence_at_most_three",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → G.indepNum ≤ 3 → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "637f22fee735e332b61362a9f1cecc18832cd5206cb4ef4ff4d7f9d3e4f6c3c9"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_leaf",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ (z : α), G.degree z = 1 → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "88347ec6ba79bd6d5d3bd4966741260ab268452d26d204ee869e6eb81baecf0c"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_no_induced_two_edges",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (z s y t : α), G.Adj z s → G.Adj y t → G.Adj z y ∨ G.Adj z t ∨ G.Adj s y ∨ G.Adj s t) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "566016fbaabd908352add2e52fde01c43582eafc002d91a66c1eec41fab5910e"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_order_and_second_degree",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → Fintype.card α ≤ 2 * G.secondSmallestDegree + 1 + min G.minDegree ((G.secondSmallestDegree + 1) / 2) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "8d828d73b08df45ecf5dfe4e3ff4de6aacb226dfbbd51b390450ea3f451a70bd"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_path_missing_at_most_two",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (z : α), G.secondSmallestDegree < 2 * G.degree z) → ∀ {c d : α} (q : G.Walk c d), q.IsPath → Fintype.card α ≤ q.length + 3 → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "ea2b5742e84296598b9632416de10ce1f0912b28ad044b610dd37f7d4e075c7c"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_traceable_deletion",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ (z : α), G.secondSmallestDegree < 2 * G.degree z → (∃ (a : { v : α // v ≠ z }) (b : { v : α // v ≠ z }) (q : (SimpleGraph.induce {v : α | v ≠ z} G).Walk a b), q.IsHamiltonian) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "8cf6532aa0f4d8403228e21970fa4ed8368899e7876f2b5aa870e170ce1882af"
+    },
+    {
+      "name": "Wow189Traceability.conjecture189_of_triangle_free",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (x y t : α), G.Adj x y → G.Adj y t → ¬G.Adj x t) → ∃ (a : α) (b : α) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "881907bf7be69f76b6dae72354ed2d980a53dab08491655f910d9a298462f0b0"
+    },
+    {
+      "name": "Wow189Traceability.diameter_le_five",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ (a b : V), G.dist a b ≤ 5",
+      "statement_sha256": "1b43e31e3be5bbdb98d9159feff5b7c208737844964d8094e1ffd23ad505d7ea"
+    },
+    {
+      "name": "Wow189Traceability.distance_le_four_of_second_degree_le_eight",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∀ (v : V), Nat.card (SimpleGraph.induce {w : V | w ≠ v} G).ConnectedComponent ≤ 1) → G.secondSmallestDegree ≤ 8 → ∀ (a b : V), G.dist a b ≤ 4",
+      "statement_sha256": "1c9710efc8bc0d5f3cb55e0802b49861aa4f29df2664ee8da58400ae466993c7"
+    },
+    {
+      "name": "Wow189Traceability.exists_longer_path_of_biclique_exterior_component",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (∀ (v : α), G.distEven v ≤ 1 + G.secondSmallestDegree) → ∀ {a b : α} (p : G.Walk a b), p.IsPath → ∀ (L R : Finset α), Disjoint L R → 2 ≤ L.card → 2 ≤ R.card → (∀ v ∈ L ∪ R, v ∉ p.support) → (∀ v ∈ L, {x ∈ G.neighborFinset v | x ∉ p.support} = R) → (∀ v ∈ R, {x ∈ G.neighborFinset v | x ∉ p.support} = L) → ∃ (x : α) (y : α) (q : G.Walk x y), q.IsPath ∧ p.length < q.length",
+      "statement_sha256": "df323270de400992a119e8f64a4e2f38aa88a74da54a16b69f247586b6519bef"
+    },
+    {
+      "name": "Wow189Traceability.high_pair_distance_le_four",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ {a b : V}, G.secondSmallestDegree ≤ G.degree a → G.secondSmallestDegree ≤ G.degree b → G.dist a b ≤ 4",
+      "statement_sha256": "fabd2648ad8c89671ecde162a6c62446a1addb5e98291e6dfedd9244ebce01f1"
+    },
+    {
+      "name": "Wow189Traceability.longer_path_of_small_exterior_component",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [DecidableEq α] [Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (∀ (v : α), G.distEven v ≤ 1 + G.secondSmallestDegree) → 2 ≤ G.secondSmallestDegree → ∀ {a b : α} (p : G.Walk a b), p.IsPath → ∀ (C : Finset α) {z w : α}, z ∈ C → w ∈ C → G.Adj z w → (∀ v ∈ C, v ∉ p.support) → (∀ v ∈ C, ∀ (t : α), G.Adj v t → t ∉ p.support → t ∈ C) → (C.card ≤ (G.secondSmallestDegree + 1) / 2 ∨ C.card ≤ (G.secondSmallestDegree + 1) / 2 + 1 ∧ ∃ x ∈ C, ∃ y ∈ C, x ≠ y ∧ ¬G.Adj x y) → ∃ (u : α) (v : α) (q : G.Walk u v), q.IsPath ∧ p.length < q.length",
+      "statement_sha256": "ad5581f832a29708ec057e90850b36c7d1504443e372c1a8685989133f98d751"
+    },
+    {
+      "name": "Wow189Traceability.longer_path_or_quadratic_length_of_critical_exterior",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj],\n  G.Connected →\n    (∀ (v : α), G.distEven v ≤ 1 + G.secondSmallestDegree) →\n      ∀ {a b : α} (p : G.Walk a b),\n        p.IsPath →\n          ∀ (C : Finset α),\n            3 ≤ C.card →\n              2 * C.card = G.secondSmallestDegree + 2 →\n                ∀ {z w : α},\n                  z ∈ C →\n                    w ∈ C →\n                      G.Adj z w →\n                        (∀ v ∈ C, v ∉ p.support) →\n                          (∀ v ∈ C, ∀ (t : α), G.Adj v t → t ∉ p.support → t ∈ C) →\n                            (∃ (u : α) (v : α) (q : G.Walk u v), q.IsPath ∧ p.length < q.length) ∨\n                              C.card * C.card + C.card ≤ p.length + 2 ∧\n                                ∀ r ∈ C,\n                                  G.secondSmallestDegree ≤ G.degree r →\n                                    have S := {x ∈ G.neighborFinset r | x ∉ C};\n                                    have H := SimpleGraph.induce {v : α | v ∉ C ∧ v ∉ S} G;\n                                    2 ≤ {v ∈ p.support.toFinset | v ∉ S ∧ ¬Even (G.dist r v) ∧ {s ∈ S | Even (G.dist s v)}.card = 1}.card ∧ ∀ (A B : Fin C.card → { v : α // v ∉ C ∧ v ∉ S }), (∀ (i : Fin C.card), H.Adj (A i) (B i)) → ∃ (i : Fin C.card) (j : Fin C.card), i ≠ j ∧ H.Reachable (A i) (A j)",
+      "statement_sha256": "48b9f9928bbf6850398358c1af11dd338d289745ff2af24140ab9218cb29ee9a"
+    },
+    {
+      "name": "Wow189Traceability.longest_path_endpoints_cover_vertex_deletion",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [DecidableEq α] [inst_2 : Nontrivial α] (G : SimpleGraph α) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ {a b : α} (p : G.Walk a b), p.IsPath → (∀ (u v : α) (q : G.Walk u v), q.IsPath → q.length ≤ p.length) → ∀ (c : α) (x : { v : α // v ≠ c }), (∃ (ha : a ≠ c), (SimpleGraph.induce {v : α | v ≠ c} G).Reachable x ⟨a, ha⟩) ∨ ∃ (hb : b ≠ c), (SimpleGraph.induce {v : α | v ≠ c} G).Reachable x ⟨b, hb⟩",
+      "statement_sha256": "3cd0240afceba47775dd8a3ad82bee0f2da69f25544af9a6faed3e4048db7251"
+    },
+    {
+      "name": "Wow189Traceability.regular_boundary_partners",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → Fintype.card V = 2 * G.secondSmallestDegree + 2 → (∀ (v : V), G.degree v = G.secondSmallestDegree) → ∀ (v : V), ∃ (w : V), insert w (G.neighborFinset w) = (insert v (G.neighborFinset v))ᶜ",
+      "statement_sha256": "71b7a0e27905649de1390694438b38fda689fd4f02435867a7d24570f45427c0"
+    },
+    {
+      "name": "Wow189Traceability.traceable_of_cut_vertex",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → (∃ (v : V), 2 ≤ Nat.card (SimpleGraph.induce {w : V | w ≠ v} G).ConnectedComponent) → ∃ (a : V) (b : V) (p : G.Walk a b), p.IsHamiltonian",
+      "statement_sha256": "e8082530ccaadc113d62a2c43605d9df88f31bd92dc04981f6da3ac14e7325ba"
+    },
+    {
+      "name": "Wow189Traceability.traceable_of_independent_high_exterior",
+      "statement": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Nontrivial V] (G : SimpleGraph V) [inst_3 : DecidableRel G.Adj], G.Connected → (Finset.image G.distEven Finset.univ).max' ⋯ ≤ 1 + G.secondSmallestDegree → ∀ (p : List V), p.Nodup → List.IsChain G.Adj p → (∀ x ∉ p, ∀ y ∉ p, ¬G.Adj x y) → (∀ x ∉ p, G.secondSmallestDegree ≤ G.degree x) → ∃ (a : V) (b : V) (w : G.Walk a b), w.IsHamiltonian",
+      "statement_sha256": "71890e8fdf9edd21df87daaaddc651d959bb8169fcabb0bd32ce8821045684c8"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Wow189Traceability.conjecture189_of_diam_le_two",
+    "Wow189Traceability.conjecture189_of_bipartite",
+    "Wow189Traceability.conjecture189_of_triangle_free",
+    "Wow189Traceability.conjecture189_of_four_cycle_free",
+    "Wow189Traceability.conjecture189_of_no_induced_two_edges",
+    "Wow189Traceability.conjecture189_of_independence_at_most_three",
+    "Wow189Traceability.conjecture189_of_order_and_second_degree",
+    "Wow189Traceability.conjecture189_of_edge_on_no_odd_cycle",
+    "Wow189Traceability.conjecture189_of_edge_tie_bound",
+    "Wow189Traceability.conjecture189_of_block_graph",
+    "Wow189Traceability.conjecture189_of_leaf",
+    "Wow189Traceability.conjecture189_of_degree_sum_ge_card_sub_two",
+    "Wow189Traceability.conjecture189_of_traceable_deletion",
+    "Wow189Traceability.conjecture189_of_path_missing_at_most_two",
+    "Wow189Traceability.longest_path_endpoints_cover_vertex_deletion",
+    "Wow189Traceability.exists_longer_path_of_biclique_exterior_component",
+    "Wow189Traceability.longer_path_of_small_exterior_component",
+    "Wow189Traceability.longer_path_or_quadratic_length_of_critical_exterior",
+    "Wow189Traceability.diameter_le_five",
+    "Wow189Traceability.high_pair_distance_le_four",
+    "Wow189Traceability.components_after_deletion",
+    "Wow189Traceability.traceable_of_cut_vertex",
+    "Wow189Traceability.distance_le_four_of_second_degree_le_eight",
+    "Wow189Traceability.traceable_of_independent_high_exterior",
+    "Wow189Traceability.bare_odd_cycle_spans",
+    "Wow189Traceability.regular_boundary_partners"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,225 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Partial Results on DeLaVina WOWII Conjecture 189"
+  description: "DeLaVina's Written on the Wall II Conjecture 189 asks whether a finite connected graph whose vertices each have at most 1 + sigma vertices at even distance, where sigma is the second-smallest degree, is traceable. The conjecture remains open in general. This package proves 26 partial results (T1-T24, T26, T27; label 25 unused) in Lean 4 with Mathlib, including traceability classes, path-extension lemmas, and universal metric bounds such as diameter at most 5. Grouping 2 + 10 + 2 + 6 + 6 = 26: 2 (T1, T22) recover theorems of Easwar and Johari (arXiv:2609.11719); 10 are corollaries of their Theorem B; 2 combine classical criteria with cut-vertex or even-distance arguments; 6 are short counting, direct-transfer, or internal consequences; and 6 (T7, T16, T17, T18, T20, T23) were not found in the searches logged, with T7 giving an order-degree threshold reaching n >= 2 sigma + 4 on 2-connected graphs of diameter >= 3. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/wow189-even-distance-traceability"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C45", "05C12", "68V20"]
+
+sources:
+  - title: "Partial Results on DeLaVina WOWII Conjecture 189"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/wow189-even-distance-traceability"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/wow189-even-distance-traceability"
+    relationship: other
+    author_endorsement: participated
+    note: "Target companion page (external publication pending). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Prior-work searches are archived in the accompanying literature search record (dated 2026-12-09 with a 2026-12-10 Zenodo follow-up); no novelty claim is made for any result."
+  - title: "Conditions for traceability under a bound on the size of even-distance sets"
+    authors:
+      - "Rohun Easwar"
+      - "Shaurya Johari"
+    id: "https://arxiv.org/abs/2609.11719"
+    type: paper
+    location: "https://arxiv.org/abs/2609.11719"
+    relationship: background
+    author_endorsement: n/a
+    note: "Read in full. Theorem B proves Conjecture 189 for diameter at most 2 (Theorem 2.3), n <= 2 sigma + 2 (Lemma 2.5 and Theorem 4.1), 2-connected graphs with n = 2 sigma + 3 (Theorem 4.2), and graphs with a cut vertex (Theorem 5.11). T1 and T22 recover Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, and T21 follow from Theorem B in a few lines; T7 gives an order-degree threshold reaching beyond Theorem B on 2-connected graphs of diameter >= 3 with n >= 2 sigma + 4 (permitted only when delta >= 3 and sigma >= 5, n >= 14; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6)."
+  - title: "A 17-vertex counterexample to Graffiti conjecture 72, and computational checks of four open WOWII conjectures"
+    authors:
+      - "Christian Rolando"
+    id: "https://doi.org/10.5281/zenodo.24662163"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24662163"
+    relationship: background
+    author_endorsement: n/a
+    note: "Read in full and recorded in the accompanying literature search archive (external companion page pending). Proposition 3(1) exhaustively verifies Conjecture 189 across all 11,989,763 connected graph isomorphism classes on 2 <= n <= 10 vertices and Section 4 confirms Conjecture 189 remains open."
+  - title: "Formal Conjectures: Written on the Wall II Conjecture 189 specification"
+    authors:
+      - "Google DeepMind"
+    id: "https://github.com/google-deepmind/formal-conjectures"
+    type: other
+    location: "GitHub repository google-deepmind/formal-conjectures (launched 2025; WOWII Conjecture 189 specification added October 23, 2026)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Lean 4 statement of Written on the Wall II Conjecture 189 as an open formalization target; no proof or lemma is taken from it."
+  - title: "Some history of the development of graffiti"
+    authors:
+      - "Ermelinda DeLaViña"
+    id: "https://doi.org/10.1090/dimacs/069/06"
+    type: paper
+    location: "DIMACS Ser. Discrete Math. Theoret. Comput. Sci., vol. 69, AMS (2007), 81-118"
+    relationship: background
+    author_endorsement: n/a
+    note: "Historical survey of Graffiti and Graffiti.pc conjectures."
+  - title: "Note on Hamilton circuits"
+    authors:
+      - "Øystein Ore"
+    id: "https://doi.org/10.2307/2308928"
+    type: paper
+    location: "Amer. Math. Monthly 67(1) (1960), 55"
+    relationship: background
+    author_endorsement: n/a
+    note: "Classical degree-sum condition for Hamiltonicity and traceability."
+  - title: "A note on Hamiltonian circuits"
+    authors:
+      - "Václav Chvátal"
+      - "Paul Erdős"
+    id: "https://doi.org/10.1016/0012-365X(72)90079-9"
+    type: paper
+    location: "Discrete Mathematics 2(2) (1972), 111-113"
+    relationship: background
+    author_endorsement: n/a
+    note: "Classical connectivity-independence traceability criterion (alpha(G) <= kappa(G) + 1) contextualizing T6 alongside Easwar-Johari Theorem 5.11."
+  - title: "Hamiltonian circuits in random graphs"
+    authors:
+      - "Lajos Pósa"
+    id: "https://doi.org/10.1016/0012-365X(76)90068-6"
+    type: paper
+    location: "Discrete Mathematics 14(4) (1976), 359-364"
+    relationship: background
+    author_endorsement: n/a
+    note: "Classical path-rotation operation."
+  - title: "A method in graph theory"
+    authors:
+      - "J. A. Bondy"
+      - "Václav Chvátal"
+    id: "https://doi.org/10.1016/0012-365X(76)90078-9"
+    type: paper
+    location: "Discrete Mathematics 15(2) (1976), 111-135"
+    relationship: background
+    author_endorsement: n/a
+    note: "Classical degree-sum closure technique."
+  - title: "Graph Theory (5th ed.)"
+    authors:
+      - "Reinhard Diestel"
+    id: "https://doi.org/10.1007/978-3-662-53622-3"
+    type: paper
+    location: "Graduate Texts in Mathematics, vol. 173, Springer, Berlin (2017)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Standard textbook reference for graph connectivity and Hamiltonian paths."
+  - title: "Refutation of spectral graph theory conjectures with search algorithms"
+    authors:
+      - "Milo Roucairol"
+      - "Tristan Cazenave"
+    id: "https://arxiv.org/abs/2409.18626"
+    type: paper
+    location: "arXiv:2409.18626 (2024)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cited solely for disambiguation: its Table 1 entry '189 R' refers to Fajtlowicz's original Graffiti, not DeLaViña's Written on the Wall II Conjecture 189."
+  - title: "Minimum degree, leaf number and traceability"
+    authors:
+      - "Simon Mukwembi"
+    id: "https://doi.org/10.1007/s10587-013-0036-y"
+    type: paper
+    location: "Czechoslovak Math. J. 63(2) (2013), 539-545"
+    relationship: background
+    author_endorsement: n/a
+    note: "Distinct Graffiti.pc traceability variant logged in the accompanying literature search archive: treats minimum degree vs. spanning-tree leaf number rather than even-distance counts."
+  - title: "Connected domination number and traceable graphs"
+    authors:
+      - "P. Mafuta"
+    id: "https://doi.org/10.47443/ejm.2023.027"
+    type: paper
+    location: "Electron. J. Math. 5 (2023), 54-59"
+    relationship: background
+    author_endorsement: n/a
+    note: "Distinct Graffiti.pc traceability variant logged in the accompanying literature search archive: treats connected domination bounds rather than even-distance counts."
+
+related_formalizations: []
+
+status:
+  scope: "Partial results toward Conjecture 189; the general conjecture remains open, and no novelty claim is made for any result. 26 compared theorems in comparator.json (numbered T1-T24, T26, T27 matching Challenge.lean; label 25 is unused) are proved in Lean 4 + Mathlib with zero sorry, zero native_decide and standard axioms only (299 declarations explicitly listed in Wow189Traceability/Verify.lean). Challenge.lean intentionally holds 26 sorry specification placeholders per the Palomar Comparator interface. T1 and T22 recover Easwar-Johari (arXiv:2609.11719, read in full) Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, T21 follow from Easwar-Johari Theorem B in a few lines; T3 (triangle-free: bipartite, or nonbipartite C5, C7) and T4 (finite C4-free class: sigma <= 2, n <= 9; 11 isomorphism classes, n <= 7) reduce via Theorem B; T6 (Chvatal-Erdos independence-connectivity criterion + Thm. 5.11 for cut vertices) and T12 (Ore-type longest-path argument + even-distance bound at n - 2) combine classical criteria with cut-vertex or even-distance arguments; T13, T14, T24 follow by short path-position counting, T27 by a direct sigma-regular boundary count, T26 by a direct forward-and-backward transfer along the cycle, and T19 follows from T20 (grouping 2 + 10 + 2 + 6 + 6 = 26); T7 (order-degree threshold reaching n >= 2 sigma + 4 on 2-connected graphs of diameter >= 3; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6), T18, T20, T23, plus T16 and T17 (unchecked proposed longer elementary sketches) have no checked derivation in the logged searches."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build on an ephemeral cloud machine and Verify.lean axiom checks); as recorded in Wow189Traceability/fidelity.json, Challenge.lean and Defs.lean were authored by gemini-4-neon-high (google family) and statement-fidelity audited by gpt-6.2-astra (openai family). Earlier mixed-provider proof-builder model versions and raw session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and ephemeral cloud build"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization and statement-fidelity checks."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems."
+
+fidelity:
+  divergences: "distEven uses Mathlib SimpleGraph.dist, which gives an unreachable vertex the default distance 0; every compared theorem assumes G.Connected, so this default never applies. Theorem 18 states its last clause for indexed edges (A_i, B_i), i in Fin k, as two distinct indices whose first endpoints lie in one connected component of H."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Verified by a full-kernel Lean 4.35 build of Wow189Traceability/Verify.lean (299 declarations; 26 compared theorems in comparator.json; 50 declarations in Sanity.lean, including 26 non-vacuity witnesses). An automated statement-fidelity assessment, recorded in Wow189Traceability/fidelity.json, compared the 26 formal theorem statements and the shared definitions against the informal mathematical statements, using a back-translation of each formal statement, and recorded sign-offs on the domain guards. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "Wow189Traceability"
+  theorems:
+    - name: "conjecture189_of_diam_le_two"
+      informal: "Theorem 1 (Diameter at most 2): If dist_G(u, v) <= 2 for all u, v in V(G), then G has a Hamiltonian path. (Recovers Easwar-Johari, arXiv:2609.11719, Theorem 2.3.)"
+    - name: "conjecture189_of_bipartite"
+      informal: "Theorem 2 (Bipartite graphs): If G admits a proper 2-coloring c : V(G) -> Bool (so G is bipartite), then G has a Hamiltonian path."
+    - name: "conjecture189_of_triangle_free"
+      informal: "Theorem 3 (Triangle-free graphs): If G has no triangles (for all x, y, t, xy in E(G) and yt in E(G) imply xt not in E(G)), then G has a Hamiltonian path."
+    - name: "conjecture189_of_four_cycle_free"
+      informal: "Theorem 4 (C_4-free graphs): If every pair of distinct vertices x != y has at most one common neighbor (|N(x) intersect N(y)| <= 1), then G has a Hamiltonian path."
+    - name: "conjecture189_of_no_induced_two_edges"
+      informal: "Theorem 5 (2K_2-free graphs): If for any two edges zs, yt in E(G) at least one of zy, zt, sy, st is an edge of G, then G has a Hamiltonian path."
+    - name: "conjecture189_of_independence_at_most_three"
+      informal: "Theorem 6 (Independence number at most 3): If the independence number satisfies alpha(G) <= 3, then G has a Hamiltonian path."
+    - name: "conjecture189_of_order_and_second_degree"
+      informal: "Theorem 7 (Order-degree threshold): If n <= 2 sigma(G) + 1 + min(delta(G), floor((sigma(G) + 1)/2)) where delta(G) is the minimum degree of G, then G has a Hamiltonian path."
+    - name: "conjecture189_of_edge_on_no_odd_cycle"
+      informal: "Theorem 8 (Edge on no odd cycle): If there exists an edge uv in E(G) such that every cycle starting along u -> v has even length, then G has a Hamiltonian path."
+    - name: "conjecture189_of_edge_tie_bound"
+      informal: "Theorem 9 (Edge distance-tie parity bound): If there exists an edge uv in E(G) such that |{w : dist(u,w) = dist(v,w)}| <= 2|{w : dist(u,w) = dist(v,w) and Even(dist(u,w))}| + 1 (at most one more odd-distance tie than even-distance tie), then G has a Hamiltonian path."
+    - name: "conjecture189_of_block_graph"
+      informal: "Theorem 10 (Block graphs): If every pair of distinct nonadjacent vertices x, y is separated by some vertex c not in {x, y} (so x and y are not reachable from each other in G - c), then G has a Hamiltonian path."
+    - name: "conjecture189_of_leaf"
+      informal: "Theorem 11 (Pendant vertex): If G has a vertex z of degree 1, then G has a Hamiltonian path."
+    - name: "conjecture189_of_degree_sum_ge_card_sub_two"
+      informal: "Theorem 12 (Ore-type degree sum n - 2): If deg(x) + deg(y) >= n - 2 for every pair of distinct nonadjacent vertices x, y, then G has a Hamiltonian path."
+    - name: "conjecture189_of_traceable_deletion"
+      informal: "Theorem 13 (Traceable vertex deletion): If there exists a vertex z with 2deg(z) > sigma(G) such that G - z has a Hamiltonian path, then G has a Hamiltonian path."
+    - name: "conjecture189_of_path_missing_at_most_two"
+      informal: "Theorem 14 (Path missing at most 2 vertices): If every vertex z satisfies 2deg(z) > sigma(G) and G contains a simple path of length >= n - 3 (missing at most two vertices), then G has a Hamiltonian path."
+    - name: "longest_path_endpoints_cover_vertex_deletion"
+      informal: "Theorem 15 (Longest-path endpoint coverage): For any longest simple path p from a to b in G, any vertex c in V(G), and any x in V(G) minus {c}, x is reachable in G - c from at least one of a (with a != c) or b (with b != c)."
+    - name: "exists_longer_path_of_biclique_exterior_component"
+      informal: "Theorem 16 (Biclique exterior component): If a simple path p omits disjoint vertex sets L, R with |L| >= 2, |R| >= 2 such that every vertex of L has off-path neighborhood exactly R and every vertex of R has off-path neighborhood exactly L, then G has a simple path strictly longer than p."
+    - name: "longer_path_of_small_exterior_component"
+      informal: "Theorem 17 (Small closed exterior set): If sigma(G) >= 2 and a simple path p omits an off-path set C closed under off-path neighbors, containing an edge zw, with either |C| <= floor((sigma(G) + 1)/2) or (|C| <= floor((sigma(G) + 1)/2) + 1 and C contains two distinct nonadjacent vertices), then G has a simple path strictly longer than p."
+    - name: "longer_path_or_quadratic_length_of_critical_exterior"
+      informal: "Theorem 18 (Critical exterior quadratic-length dichotomy): If a simple path p omits a closed exterior set C containing an edge with |C| = k >= 3 and 2k = sigma(G) + 2, then either G has a simple path strictly longer than p, or else (i) p.length >= k^2 + k - 2, and (ii) for every r in C with deg(r) >= sigma(G), letting S = N(r) minus C and H = G - (C union S), at least 2 vertices v in V(p) minus S lie at odd distance from r and at even distance from a unique vertex of S, and for any k indexed edges (A_i, B_i) in H (i in Fin k), there are two distinct indices i != j whose first endpoints A_i and A_j lie in the same connected component of H."
+    - name: "diameter_le_five"
+      informal: "Theorem 19 (Universal diameter bound): For every pair of vertices a, b in V(G), dist_G(a, b) <= 5."
+    - name: "high_pair_distance_le_four"
+      informal: "Theorem 20 (High-degree pair distance bound): For any vertices a, b in V(G) with deg(a) >= sigma(G) and deg(b) >= sigma(G), dist_G(a, b) <= 4."
+    - name: "components_after_deletion"
+      informal: "Theorem 21 (Vertex-deletion component bound): For every vertex v in V(G), deleting v leaves at most 2 connected components in G - v."
+    - name: "traceable_of_cut_vertex"
+      informal: "Theorem 22 (Cut vertex): If there exists a vertex v in V(G) such that G - v has at least 2 connected components, then G has a Hamiltonian path. (Recovers the non-2-connected theorem of Easwar-Johari, arXiv:2609.11719, Theorem 5.11.)"
+    - name: "distance_le_four_of_second_degree_le_eight"
+      informal: "Theorem 23 (Diameter <= 4 for 2-connected graphs with sigma <= 8): If G - v has at most 1 connected component for every v in V(G) and sigma(G) <= 8, then dist_G(a, b) <= 4 for all a, b in V(G)."
+    - name: "traceable_of_independent_high_exterior"
+      informal: "Theorem 24 (Independent high-degree exterior): If p is a simple path (represented as a duplicate-free list adjacent along G) whose complement V(G) minus p is an independent set and every vertex outside p has degree at least sigma(G), then G has a Hamiltonian path."
+    - name: "bare_odd_cycle_spans"
+      informal: "Theorem 26 (Spanning bare odd cycle; label 25 unused): If x : Z -> V(G) is a (2k+1)-periodic sequence injective on every window of 2k+1 consecutive integers such that each consecutive edge x(i)x(i+1) lies in no triangle and x(i) is never adjacent to x(i+3), then x is surjective onto V(G)."
+    - name: "regular_boundary_partners"
+      informal: "Theorem 27 (Regular boundary antipodes): If n = 2 sigma(G) + 2 and G is sigma(G)-regular (for all v, deg(v) = sigma(G)), then for every vertex v in V(G) there exists w in V(G) whose closed neighborhood {w} union N(w) equals the exact complement of {v} union N(v)."
