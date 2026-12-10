@@ -4,7 +4,6 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/wow189-even-distance-traceability
-- **Repository:** https://github.com/mathdiscoveries/wow189-even-distance-traceability
 - **License:** Apache-2.0
 
 ## Build and Check
@@ -15,7 +14,7 @@ lake build Wow189Traceability.Verify
 lake build Wow189Traceability.Sanity
 ```
 
-`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library). The optional audit modules `Wow189Traceability.Verify` (299 declarations explicitly listed in `Wow189Traceability/Verify.lean`) and `Wow189Traceability.Sanity` (50 checks including 26 concrete non-vacuity witnesses) build via the commands above. To replay the independent `Challenge`/`Solution` kernel equivalence check, invoke the external Palomar `comparator` binary against `comparator.json` in this directory (for example, `comparator comparator.json`, comparing the `Challenge` and `Solution` targets configured in `comparator.json`). Computational benchmarks and profile checks accompany the manuscript (https://mathdiscoveries.org/results/wow189-even-distance-traceability).
+`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library). The optional audit modules `Wow189Traceability.Verify` (299 explicitly listed declarations) and `Wow189Traceability.Sanity` (50 theorems: 26 concrete non-vacuity witnesses, 19 positive tests, and 5 negative tests) build via the commands above. To replay the independent `Challenge`/`Solution` kernel equivalence check, invoke the external Palomar `comparator` binary against `comparator.json` in this directory (for example, `comparator comparator.json`, comparing the `Challenge` and `Solution` targets configured in `comparator.json`). Computational benchmarks and profile checks accompany the manuscript (companion page and archive at https://mathdiscoveries.org/results/wow189-even-distance-traceability).
 
 ## Scope and Prior Work
 
@@ -42,7 +41,7 @@ The grouping below is disjoint and totals `2 + 10 + 2 + 6 + 6 = 26`, matching th
 
 ## Prior Work and Antecedents
 
-- **Rohun Easwar and Shaurya Johari**, *"Conditions for traceability under a bound on the size of even-distance sets"* (`https://arxiv.org/abs/2609.11719`) — Read in full. Theorem B proves Conjecture 189 for diameter at most 2 (Theorem 2.3), n <= 2 sigma + 2 (Lemma 2.5 and Theorem 4.1), 2-connected graphs with n = 2 sigma + 3 (Theorem 4.2), and graphs with a cut vertex (Theorem 5.11). T1 and T22 recover Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, and T21 follow from Theorem B in a few lines; T7 gives an order-degree threshold reaching beyond Theorem B on 2-connected graphs of diameter >= 3 with n >= 2 sigma + 4 (permitted only when delta >= 3 and sigma >= 5, n >= 14; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6).
+- **Rohun Easwar and Shaurya Johari**, *"Conditions for traceability under a bound on the size of even-distance sets"* (`https://arxiv.org/abs/2609.11719`) — Read in full. Theorem B proves Conjecture 189 for diameter at most 2 (Theorem 2.3), n <= 2 sigma + 2 (Lemma 2.5 and Theorem 4.1), 2-connected graphs with n = 2 sigma + 3 (Theorem 4.2), and graphs with a cut vertex (Theorem 5.11). T1 and T22 recover Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, and T21 follow from Theorem B in a few lines; T7 gives an order-degree threshold reaching beyond Theorem B on 2-connected graphs of diameter >= 3 with n >= 2 sigma + 4 (permitted only when delta >= 3 and sigma >= 5, n >= 14; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6, and by the 16-vertex 6-cycle blow-up H_16, which meets both the even-distance hypothesis and T7 with equality while escaping Theorem B, Chvatal-Erdos, and Bondy-Chvatal traceability closure).
 - **Christian Rolando**, *"A 17-vertex counterexample to Graffiti conjecture 72, and computational checks of four open WOWII conjectures"* (`https://doi.org/10.5281/zenodo.24662163`) — Read in full and recorded in the accompanying literature search archive. Proposition 3(1) exhaustively verifies Conjecture 189 across all 11,989,763 connected graph isomorphism classes on 2 <= n <= 10 vertices and Section 4 confirms Conjecture 189 remains open.
 - **Google DeepMind** (2025), *"Formal Conjectures: Written on the Wall II Conjecture 189 specification"* ((external online repository)) — Lean 4 statement of Written on the Wall II Conjecture 189 as an open formalization target; no proof or lemma is taken from it.
 - **Ermelinda DeLaViña** (2007), *"Some history of the development of graffiti"* (`https://doi.org/10.1090/dimacs/069/06`) — Historical survey of Graffiti and Graffiti.pc conjectures.
