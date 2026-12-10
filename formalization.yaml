@@ -19,11 +19,11 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://mathdiscoveries.org/results/wow189-even-distance-traceability"
-    type: paper
+    type: original-proof
     location: "https://mathdiscoveries.org/results/wow189-even-distance-traceability"
-    relationship: formalizes
+    relationship: other
     author_endorsement: participated
-    note: "Companion preprint and archive. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Prior-work searches are archived in the accompanying literature search record (dated 2026-12-09 with a 2026-12-10 Zenodo follow-up); no novelty claim is made for any result."
+    note: "Companion page and archive for the preprint. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Prior-work searches are archived in the accompanying literature search record (dated 2026-12-09 with a 2026-12-10 Zenodo follow-up); no novelty claim is made for any result."
   - title: "Conditions for traceability under a bound on the size of even-distance sets"
     authors:
       - "Rohun Easwar"
@@ -33,7 +33,7 @@ sources:
     location: "https://arxiv.org/abs/2609.11719"
     relationship: background
     author_endorsement: n/a
-    note: "Read in full. Theorem B proves Conjecture 189 for diameter at most 2 (Theorem 2.3), n <= 2 sigma + 2 (Lemma 2.5 and Theorem 4.1), 2-connected graphs with n = 2 sigma + 3 (Theorem 4.2), and graphs with a cut vertex (Theorem 5.11). T1 and T22 recover Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, and T21 follow from Theorem B in a few lines; T7 gives an order-degree threshold reaching beyond Theorem B on 2-connected graphs of diameter >= 3 with n >= 2 sigma + 4 (permitted only when delta >= 3 and sigma >= 5, n >= 14; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6, and by the 16-vertex 6-cycle blow-up H_16, which meets both the even-distance hypothesis and T7 with equality while escaping Theorem B, Chvatal-Erdos, and Bondy-Chvatal traceability closure)."
+    note: "Read in full. Theorem B proves Conjecture 189 for diameter at most 2 (Theorem 2.3), n <= 2 sigma + 2 (Lemma 2.5 and Theorem 4.1), 2-connected graphs with n = 2 sigma + 3 (Theorem 4.2), and graphs with a cut vertex (Theorem 5.11). T1 and T22 recover Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, and T21 follow from Theorem B in a few lines; T7 gives an order-degree threshold reaching beyond Theorem B on 2-connected graphs of diameter >= 3 with n >= 2 sigma + 4 (permitted only when delta >= 3 and sigma >= 5, n >= 14; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6)."
   - title: "A 17-vertex counterexample to Graffiti conjecture 72, and computational checks of four open WOWII conjectures"
     authors:
       - "Christian Rolando"
@@ -138,12 +138,12 @@ sources:
     note: "Distinct Graffiti.pc traceability variant logged in the accompanying literature search archive: treats connected domination bounds rather than even-distance counts."
 
 related_formalizations:
-  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean"
+  - id: "https://github.com/google-deepmind/formal-conjectures"
     relationship: independent
-    note: "Independent formalization targeting the same open problem (Written on the Wall II Conjecture 189, specified in google-deepmind/formal-conjectures on October 23, 2026). This package has zero imports and takes no code, proof, or lemma from that repository, independently defining degreeSequence, secondSmallestDegree, and distEven in Mathlib and proving 26 partial theorems while Conjecture 189 remains open."
+    note: "Google DeepMind Formal Conjectures (WOWII Conjecture 189 open-problem statement added October 23, 2026) records the full conjecture as an open Lean 4 formalization target; this package provides a self-contained Mathlib-based formalization proving 26 partial traceability, path-extension, and metric-bound results toward the open conjecture without importing or reusing proofs from that repository."
 
 status:
-  scope: "Partial results toward Conjecture 189; the general conjecture remains open, and no novelty claim is made for any result. 26 compared theorems in comparator.json (numbered T1-T24, T26, T27 matching Challenge.lean; label 25 is unused) are proved in Lean 4 + Mathlib with zero sorry, zero native_decide and standard axioms only in Solution.lean and the audited library (299 declarations explicitly listed in Wow189Traceability/Verify.lean). Challenge.lean intentionally holds 26 sorry specification placeholders per the Palomar Comparator interface. T1 and T22 recover Easwar-Johari (arXiv:2609.11719, read in full) Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, T21 follow from Easwar-Johari Theorem B in a few lines; T3 (triangle-free: bipartite, or nonbipartite C5, C7) and T4 (finite C4-free class: sigma <= 2, n <= 9; 11 isomorphism classes, n <= 7) reduce via Theorem B; T6 (Chvatal-Erdos independence-connectivity criterion + Thm. 5.11 for cut vertices) and T12 (Ore-type longest-path argument + even-distance bound at n - 2) combine classical criteria with cut-vertex or even-distance arguments; T13, T14, T24 follow by short path-position counting, T27 by a direct sigma-regular boundary count, T26 by a direct forward-and-backward transfer along the cycle, and T19 follows from T20 (grouping 2 + 10 + 2 + 6 + 6 = 26); T7 (order-degree threshold reaching n >= 2 sigma + 4 on 2-connected graphs of diameter >= 3; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6, and by the 16-vertex 6-cycle blow-up H_16 escaping Theorem B, Chvatal-Erdos, and Bondy-Chvatal traceability closure), T18, T20, T23, plus T16 and T17 (unchecked proposed longer elementary sketches) have no checked derivation in the logged searches."
+  scope: "Partial results toward Conjecture 189; the general conjecture remains open, and no novelty claim is made for any result. 26 compared theorems in comparator.json (numbered T1-T24, T26, T27 matching Challenge.lean; label 25 is unused) are proved in Lean 4 + Mathlib with zero sorry, zero native_decide and standard axioms only (299 declarations explicitly listed in Wow189Traceability/Verify.lean). Challenge.lean intentionally holds 26 sorry specification placeholders per the Palomar Comparator interface. T1 and T22 recover Easwar-Johari (arXiv:2609.11719, read in full) Theorems 2.3 and 5.11; T2, T5, T8, T9, T10, T11, T15, T21 follow from Easwar-Johari Theorem B in a few lines; T3 (triangle-free: bipartite, or nonbipartite C5, C7) and T4 (finite C4-free class: sigma <= 2, n <= 9; 11 isomorphism classes, n <= 7) reduce via Theorem B; T6 (Chvatal-Erdos independence-connectivity criterion + Thm. 5.11 for cut vertices) and T12 (Ore-type longest-path argument + even-distance bound at n - 2) combine classical criteria with cut-vertex or even-distance arguments; T13, T14, T24 follow by short path-position counting, T27 by a direct sigma-regular boundary count, T26 by a direct forward-and-backward transfer along the cycle, and T19 follows from T20 (grouping 2 + 10 + 2 + 6 + 6 = 26); T7 (order-degree threshold reaching n >= 2 sigma + 4 on 2-connected graphs of diameter >= 3; illustrated computationally in the companion archive by C_14(1,6,7), which also satisfies T6), T18, T20, T23, plus T16 and T17 (unchecked proposed longer elementary sketches) have no checked derivation in the logged searches."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -153,14 +153,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using distinct AI systems for specification authoring, proof construction, and independent statement-fidelity review, paired with Lean 4 kernel checking (lake build on an ephemeral cloud machine and Wow189Traceability/Verify.lean axiom checks, recorded in Wow189Traceability/receipt.json); earlier mixed-provider proof-builder model versions, specific model identifiers omitted in public reader copies, and raw prompt/session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build on an ephemeral cloud machine and Verify.lean axiom checks); Challenge.lean and Defs.lean were authored and statement-fidelity audited by independent AI systems from disjoint model families (specific AI model identities are omitted from the public export, alongside prompt transcripts and session logs)."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine and ephemeral cloud build"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; AI systems carried out proof drafting, Lean 4 formalization and statement-fidelity checks."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the package without manually authoring or refereeing the proofs; distinct AI systems handled specification authoring, proof construction, and independent statement-fidelity review, while the Lean 4 kernel performed mechanical checking. Specific model identifiers omitted in public reader copies, earlier mixed-provider proof-builder model versions, and raw prompt/session logs are unrecorded in this archive. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems."
 
 fidelity:
   divergences: "distEven uses Mathlib SimpleGraph.dist, which gives an unreachable vertex the default distance 0; every compared theorem assumes G.Connected, so this default never applies. Theorem 18 states its last clause for indexed edges (A_i, B_i), i in Fin k, as two distinct indices whose first endpoints lie in one connected component of H."
@@ -169,7 +169,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Verified by a full-kernel Lean 4.35 build of Wow189Traceability/Verify.lean (299 explicitly listed declarations; 26 compared theorems in comparator.json; 50 theorems in Sanity.lean: 26 non-vacuity witnesses, 19 positive tests, and 5 negative tests). An automated statement-fidelity assessment, recorded in Wow189Traceability/fidelity.json, compared the 26 formal theorem statements and the shared definitions against the informal mathematical statements, using a back-translation of each formal statement, and recorded sign-offs on the domain guards. Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "Verified by a full-kernel Lean 4.35 build of Wow189Traceability/Verify.lean (299 declarations; 26 compared theorems in comparator.json; 50 declarations in Sanity.lean, including 26 non-vacuity witnesses). An automated statement-fidelity assessment, recorded in Wow189Traceability/fidelity.json, compared the 26 formal theorem statements and the shared definitions against the informal mathematical statements, using a back-translation of each formal statement, and recorded sign-offs on the domain guards. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "Wow189Traceability"
