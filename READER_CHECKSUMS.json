@@ -11,34 +11,69 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "CITATION.cff",
+      "source_sha256": "f39f68a58bda74e71586819095481edc9a5d66e87c6d49f3a969c2f65b1cb817",
+      "source_lines": 10,
+      "reader_sha256": "336797846d4efe6ab512cecc03b799e33f1128d98605b63ea6f71b84d50527ee",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Challenge.lean",
+      "source_sha256": "77049b66a3948a788d591a31a9b49ca50784f55a2f8547673bf86375e1faa0f2",
+      "source_lines": 345,
+      "reader_sha256": "77049b66a3948a788d591a31a9b49ca50784f55a2f8547673bf86375e1faa0f2",
+      "reader_lines": 345,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1ce8b80fdc38d082aaff8b3a9f45129c8a2b7dd29795cb8af25ca06975c56462"
+    },
+    {
       "path": "README.md",
-      "source_sha256": "9c11440001c46812f3f5505a60ae28ed6bcafc1d222ae7cdbe78d9c7e804b5c0",
+      "source_sha256": "8789cebf9a4ebe5b539239a41873c753cad898862663d7f9254a99b10cb8f8eb",
       "source_lines": 44,
-      "reader_sha256": "57e86d5c23702e0c886ea79fefc67fb0f7d6a18d4467c3f2c7b130f9e93d5690",
+      "reader_sha256": "307be231a4385e69812dab1de484827063fc79a00546f3b80d94f3afe6ef5c8e",
       "reader_lines": 61,
       "summary": "standalone reader metadata export; reader checksum note added"
     },
     {
+      "path": "Wow189Traceability/Cases/C25.lean",
+      "source_sha256": "718e8f006791e0753f3533d43157a0b0d2a8fcd0599f3205ce629578543b311f",
+      "source_lines": 239,
+      "reader_sha256": "718e8f006791e0753f3533d43157a0b0d2a8fcd0599f3205ce629578543b311f",
+      "reader_lines": 239,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7b990550a4944e0e365c2d5782501f908168301fa568fe982dd99d4e4e4dce1c"
+    },
+    {
+      "path": "Wow189Traceability/Verify.lean",
+      "source_sha256": "68e63c0d949b3b2cb1e185646f95dea54efb40fcd80b2f6f60352dc07efd4ef7",
+      "source_lines": 310,
+      "reader_sha256": "68e63c0d949b3b2cb1e185646f95dea54efb40fcd80b2f6f60352dc07efd4ef7",
+      "reader_lines": 310,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0ea3c02208fbcd15f42121be05acadeedc02a6bc59bde96437680afd00c252aa"
+    },
+    {
       "path": "Wow189Traceability/fidelity.json",
-      "source_sha256": "c3bfe9ca72171d7dd4e47bd4046e302f1cc5679235665435d941293d47bbb602",
+      "source_sha256": "3bb52b0b9971044b81c4bfd666e1544b4e5aa160836f2245484a1523c7bc80f5",
       "source_lines": 396,
-      "reader_sha256": "089a73b73dbc22d46331e57b80ac7cf7da358f8930969d419ebd204bca53482e",
-      "reader_lines": 345,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "reader_sha256": "30f9dad13ace96efb5fa88fbe4469d9a1ee91974f76d8625535ce6effe81bce0",
+      "reader_lines": 344,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "Wow189Traceability/receipt.json",
-      "source_sha256": "e4e0c856dead7c2a68a6cffd825c83bd59e59a0225dacbc7b754b07d9befa218",
-      "source_lines": 5441,
-      "reader_sha256": "8bc84b7147b6015b6f7689ae7ac3ae8ad1a8405429e7e33699df644d2298c484",
-      "reader_lines": 5364,
+      "source_sha256": "4c5f2118bcce5f12ae741e14017a6b4e0671880841bd9a64865c478ed92cf27b",
+      "source_lines": 5455,
+      "reader_sha256": "1627c3aa49a57b0039bcb33706864a810acc181ea602f622e114ef1a75e10657",
+      "reader_lines": 5393,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "6b296a5de676e43934ae81dc71abbf27f70593c04287e598b5a2771fbaad76b6",
+      "source_sha256": "d925dfa85b09579e4e66f753ad164a49a17d18369aabe57d498e8db6da09f427",
       "source_lines": 228,
-      "reader_sha256": "80dec12beaf3d9afe92e6e3690be4218083d201a74631cae63aa9857b54f83ec",
+      "reader_sha256": "bc847a963f77e26daafeb1d068f36edd0a0cc14b061994ae8d96909e73f7b54f",
       "reader_lines": 228,
       "summary": "standalone reader metadata export"
     }

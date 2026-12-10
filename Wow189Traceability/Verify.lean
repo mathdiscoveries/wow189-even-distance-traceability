@@ -7,7 +7,7 @@ module
 
 public import Wow189Traceability
 
-/-! Full #print axioms coverage audit for Wow189Traceability. -/
+/-! Explicit #print axioms audit for the 299 listed declarations in Wow189Traceability. -/
 
 #print axioms Wow189Traceability.Case01.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_diam_le_two
 #print axioms Wow189Traceability.Case02.WrittenOnTheWallII.GraphConjecture189.conjecture189_of_bipartite

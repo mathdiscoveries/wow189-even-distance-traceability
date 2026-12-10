@@ -306,9 +306,9 @@ theorem distance_le_four_of_second_degree_le_eight (G : SimpleGraph V) [Decidabl
     (small : G.secondSmallestDegree ≤ 8) (a b : V) : G.dist a b ≤ 4 := by
   sorry
 
-/-- Theorem 24 (Independent high-degree exterior): a simple path that contains every
+/-- Theorem 24 (Independent high-degree exterior): if a simple path contains every
 vertex of degree `< σ(G)` (equivalently, every vertex off the path has degree `≥ σ(G)`)
-and whose complement is an independent set extends to a Hamiltonian path. -/
+and its complement is an independent set, then `G` has a Hamiltonian path. -/
 theorem traceable_of_independent_high_exterior (G : SimpleGraph V) [DecidableRel G.Adj]
     (h : G.Connected)
     (hs : (Finset.univ.image G.distEven).max' (by simp) ≤ 1 + G.secondSmallestDegree)

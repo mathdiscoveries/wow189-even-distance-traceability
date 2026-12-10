@@ -189,8 +189,8 @@ private theorem insert_high_isolated (h : G.Connected)
   exact (Finset.card_le_card (Finset.filter_subset_filter _ (Finset.subset_univ _))).trans
     ((_root_.Wow189Traceability.Geodesic.M004.EvenDistanceBounds.sphere_two_card_le G hs x).trans high)
 
-/-- A simple path with independent complement extends to a Hamiltonian path
-if it contains every vertex of degree below the second-smallest degree. -/
+/-- If a simple path has independent complement and contains every vertex of degree
+below the second-smallest degree, then `G` has a Hamiltonian path. -/
 theorem traceable_of_independent_high_exterior (h : G.Connected)
     (hs : (Finset.univ.image G.distEven).max' (by simp) ≤ 1 + G.secondSmallestDegree)
     (p : List V) (nd : p.Nodup) (ch : p.IsChain G.Adj)
