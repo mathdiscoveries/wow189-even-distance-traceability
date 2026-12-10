@@ -31,10 +31,11 @@ open _root_.Wow189Traceability.Core.M054.CriticalExterior
 
 /-- If a path misses a closed exterior set of k ≥ 3 vertices
 containing an edge, and 2k equals the second-smallest degree plus two, then
-either the path can be lengthened or it has at least k² + k − 2 edges.
-For every high-degree root in the exterior set, at least two path vertices see exactly
-one exit at even distance. Deleting the set and its exits leaves at most k−1 components
-containing edges. -/
+either the path can be strictly lengthened, or else (i) it has at least k² + k − 2 edges,
+and (ii) for every high-degree root in the exterior set, at least two path vertices
+outside its exits lie at odd distance from the root and at even distance from a unique
+exit, and among any k indexed edges in the graph obtained by deleting the set and its
+exits, two distinct indices have first endpoints in the same connected component. -/
 theorem longer_path_or_quadratic_length_of_critical_exterior
     {α : Type*} [Fintype α] [DecidableEq α] [Nontrivial α]
     (G : SimpleGraph α) [DecidableRel G.Adj] (h : G.Connected)

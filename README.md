@@ -14,7 +14,7 @@ lake build Wow189Traceability.Verify
 lake build Wow189Traceability.Sanity
 ```
 
-`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library). The optional audit modules `Wow189Traceability.Verify` (299 explicitly listed declarations) and `Wow189Traceability.Sanity` (50 theorems: 26 concrete non-vacuity witnesses, 19 positive tests, and 5 negative tests) build via the commands above. To run the Palomar `Challenge`/`Solution` kernel equivalence check locally, invoke the external Palomar `comparator` binary against `comparator.json` in this directory (for example, `comparator comparator.json`, comparing the `Challenge` and `Solution` targets configured in `comparator.json`). Computational benchmarks and profile checks accompany the manuscript (companion page and archive at https://mathdiscoveries.org/results/wow189-even-distance-traceability).
+`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library). The optional audit modules `Wow189Traceability.Verify` (299 explicitly listed declarations) and `Wow189Traceability.Sanity` (50 theorems: 26 concrete non-vacuity witnesses, 20 positive tests, and 4 negative tests) build via the commands above. To run the Palomar `Challenge`/`Solution` kernel equivalence check locally, invoke the external Palomar `comparator` binary against `comparator.json` in this directory (for example, `comparator comparator.json`, comparing the `Challenge` and `Solution` targets configured in `comparator.json`). Computational benchmarks and profile checks accompany the manuscript (companion page and archive at https://mathdiscoveries.org/results/wow189-even-distance-traceability).
 
 ## Scope and Prior Work
 
