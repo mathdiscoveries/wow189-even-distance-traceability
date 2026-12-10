@@ -20,18 +20,18 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "77049b66a3948a788d591a31a9b49ca50784f55a2f8547673bf86375e1faa0f2",
-      "source_lines": 345,
-      "reader_sha256": "77049b66a3948a788d591a31a9b49ca50784f55a2f8547673bf86375e1faa0f2",
-      "reader_lines": 345,
+      "source_sha256": "e0da5173eaaf954cbf02aa12ebf75cb5b5f85d9b1d9fc352fa736388bf56ede1",
+      "source_lines": 354,
+      "reader_sha256": "e0da5173eaaf954cbf02aa12ebf75cb5b5f85d9b1d9fc352fa736388bf56ede1",
+      "reader_lines": 354,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "1ce8b80fdc38d082aaff8b3a9f45129c8a2b7dd29795cb8af25ca06975c56462"
     },
     {
       "path": "README.md",
-      "source_sha256": "6cf04a3dcc4d5371a5a43e7d277e977f1a9e0faff46122f8e6a5e7a03b7b6870",
+      "source_sha256": "06e8a45e4198e342e90147db22dd053af19a7cc496e582ee6af093569ae248d7",
       "source_lines": 44,
-      "reader_sha256": "c6d651079ac2a83f8298c6ef11356fa97778b1852a52ec9b4252fff0147c7ff7",
+      "reader_sha256": "77f17f9119388b574d129f071b02f772c5682c96be4449fa7ade19ceb7ad7e04",
       "reader_lines": 61,
       "summary": "standalone reader metadata export; reader checksum note added"
     },
@@ -54,6 +54,15 @@
       "dossier_sha256": "7b990550a4944e0e365c2d5782501f908168301fa568fe982dd99d4e4e4dce1c"
     },
     {
+      "path": "Wow189Traceability/Defs.lean",
+      "source_sha256": "ef849e2d66cd5de9525c95dcfb8cbec0ebde0617a2f09c11db7a844a0d1a0eaf",
+      "source_lines": 45,
+      "reader_sha256": "ef849e2d66cd5de9525c95dcfb8cbec0ebde0617a2f09c11db7a844a0d1a0eaf",
+      "reader_lines": 45,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2a41c778da98743547e763bb08f368cdfc78e594eaab44d337f83d92971cd6bb"
+    },
+    {
       "path": "Wow189Traceability/Verify.lean",
       "source_sha256": "68e63c0d949b3b2cb1e185646f95dea54efb40fcd80b2f6f60352dc07efd4ef7",
       "source_lines": 310,
@@ -64,25 +73,25 @@
     },
     {
       "path": "Wow189Traceability/fidelity.json",
-      "source_sha256": "3bb52b0b9971044b81c4bfd666e1544b4e5aa160836f2245484a1523c7bc80f5",
+      "source_sha256": "b76ef98edad0356fd25f79e6cc430d435cb1655c8729836e427e4e840698be14",
       "source_lines": 396,
-      "reader_sha256": "c736d23514cf1948795075b13f4c1abd3719d3cc866de3a2949eb65f44d881a9",
-      "reader_lines": 345,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "reader_sha256": "03a79507152fe726d78622b7f0f4ec10bb4f9dd64baecfb33d7b6cab1cf0908d",
+      "reader_lines": 344,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "Wow189Traceability/receipt.json",
-      "source_sha256": "cafaec5084ab5256e8ef065687e54e42e3deeb6280805142ced04806e67391f8",
-      "source_lines": 5468,
-      "reader_sha256": "049a90c28f89600806ef68c50d2aa11a1c5e229f8aa434257d500c8375a0af36",
-      "reader_lines": 5394,
+      "source_sha256": "6d2cfb876065708a9feaffac1c7ccb23e23408d9fcc75ca9a19b6c59e4879f55",
+      "source_lines": 5455,
+      "reader_sha256": "4a43655f314ec9461f5c3e476123ff64cab2251f4ba5de2f94a01d097f2cafb2",
+      "reader_lines": 5393,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "904b9e12bdd8abd54be27122dc5bd6ee93b888770f9339ec4f820a454eaf8c2a",
+      "source_sha256": "e33dd4faa1d8ee7a14e8890553f508fa9580e8a9c5129569ecb776102f9fcc8a",
       "source_lines": 228,
-      "reader_sha256": "c428dca60b48172f90937d093538b0a38516208534e8735b1afd160df1b983a7",
+      "reader_sha256": "31f572286b7e78000f5183beba2a84961747b9982785beea4fa7118c3a8eebfc",
       "reader_lines": 228,
       "summary": "standalone reader metadata export"
     }

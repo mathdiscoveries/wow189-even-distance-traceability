@@ -2,6 +2,15 @@
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Tyler B. Hughes
+
+Upstream attribution (Apache-2.0):
+Copyright 2025-2026 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0.
+The open conjecture target follows `FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean`
+and the three definitions `SimpleGraph.degreeSequence`, `SimpleGraph.secondSmallestDegree`, and
+`SimpleGraph.distEven` below match verbatim `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`
+and `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/VertexDistance.lean` in
+`google-deepmind/formal-conjectures` (commit `599cfdfc8758de33186b134b3da34563305b7e9c`).
 -/
 module
 

@@ -3,7 +3,7 @@
   "target": "Wow189Traceability",
   "spec_module": "Challenge",
   "discipline": "pure-math",
-  "sources_sha256": "7708a17223e376879f0d7c97f554eb7b2b50dac85c114af509ba34dc7e862361",
+  "sources_sha256": "90a425d63bbdebf6d32e370c0c639b4f4c0d6cfd7eecba548061cbed845ea2fc",
   "verdict": "PASS",
   "blocking_reds": 0,
   "claims": [
@@ -340,6 +340,5 @@
       "The computation ban was observed. Evidence consists of staged text, digests and supplied proof-receipt fields. No graph search, enumeration, simulation, numerical experiment or arithmetic replay was performed.",
       "Lean was neither built nor run during this audit. Kernel status and witness bindings are attributed to receipt.json, mode static_preflight_over_prior_kernel_receipt."
     ]
-  },
-  "shipped_source_files": 131
+  }
 }
