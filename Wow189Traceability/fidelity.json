@@ -3,7 +3,7 @@
   "target": "Wow189Traceability",
   "spec_module": "Challenge",
   "discipline": "pure-math",
-  "sources_sha256": "cdf6acc03b348dd5e95902e5965734af207a1ce09e85124111fb423771efedd4",
+  "sources_sha256": "2c160adcba5f52f9a2f6cffdeddf679667dea7ee39e4c8ec375e3ffb47ab8108",
   "verdict": "PASS",
   "blocking_reds": 0,
   "claims": [

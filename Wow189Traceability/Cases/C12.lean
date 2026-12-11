@@ -267,13 +267,15 @@ private lemma distEven_ge_degree_add_two_of_isolated_outside_longest_path
   have hle := Finset.card_le_card hS_sub
   omega
 
--- Proof idea: take any longest path (`exists_longest_path`) and rule out an off-path
--- component `C` with `|C| ≥ 2`. The exchange bound `distEven z ≥ 2 + |N(z) ∩ V(p)| + |D(z)|`
--- (`D(z)` = second neighbours of `z` reached through off-path neighbours) gives
--- `|D(z)| < |N(z) \ V(p)|` for attached `z ≠ u₀`. Then split on the attachment set `S` of `C`:
--- `|S| = 1` yields a cut vertex, and `|S| ≥ 2` uses gap parity along `p`.
--- Note: a dominating longest path is strictly weaker than traceability (e.g. `K_{1,3}` and
--- `K_{m,m+2}` admit dominating longest paths without being traceable).
+-- Proof idea: take a longest path `p` from `a` to `b` (`exists_longest_path`) and
+-- assume for contradiction that `p` is not Hamiltonian. Then `a ≠ b` are nonadjacent
+-- with `deg a + deg b ≤ p.length` (`longest_path_degree_sum_le`), while the `n - 2`
+-- degree-sum hypothesis gives `|α| ≤ deg a + deg b + 2 ≤ p.length + 2`. Since `p`
+-- visits `p.length + 1` vertices, `p` omits a unique vertex `z`, which is therefore
+-- isolated outside `p`. The isolated-vertex bound
+-- `distEven_ge_degree_add_two_of_isolated_outside_longest_path` together with `hσ`
+-- forces `deg z + 1 ≤ secondSmallestDegree G ≤ max (deg a) (deg b)`, which
+-- contradicts applying the `n - 2` degree-sum hypothesis to `(a, z)` and `(b, z)`.
 
 /-- If every pair of distinct nonadjacent vertices has degree sum at
 least the order minus two, the even-distance bound guarantees a Hamiltonian path. -/
