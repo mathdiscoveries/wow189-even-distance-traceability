@@ -6,10 +6,12 @@ Authors: Tyler B. Hughes
 Upstream attribution (Apache-2.0):
 Copyright 2026 The Formal Conjectures Authors.
 Licensed under the Apache License, Version 2.0.
-The definitions `SimpleGraph.degreeSequence`, `SimpleGraph.secondSmallestDegree`, and
-`SimpleGraph.distEven` below match verbatim `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`
+Notice of modifications (Apache 2.0 §4(b)): Modified by Tyler B. Hughes (2026) to
+repackage the three definitions `SimpleGraph.degreeSequence`, `SimpleGraph.secondSmallestDegree`,
+and `SimpleGraph.distEven` verbatim from `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`
 and `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/VertexDistance.lean` in
-`google-deepmind/formal-conjectures` (commit `599cfdfc8758de33186b134b3da34563305b7e9c`).
+`google-deepmind/formal-conjectures` (commit `599cfdfc8758de33186b134b3da34563305b7e9c`)
+into `Wow189Traceability.Defs` for this standalone formalization.
 -/
 module
 

@@ -6,11 +6,13 @@ Authors: Tyler B. Hughes
 Upstream attribution (Apache-2.0):
 Copyright 2025-2026 The Formal Conjectures Authors.
 Licensed under the Apache License, Version 2.0.
-The open conjecture target follows `FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean`
-and the three definitions `SimpleGraph.degreeSequence`, `SimpleGraph.secondSmallestDegree`, and
-`SimpleGraph.distEven` below match verbatim `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`
+Notice of modifications (Apache 2.0 §4(b)): Modified by Tyler B. Hughes (2026) to
+extract the three definitions `SimpleGraph.degreeSequence`, `SimpleGraph.secondSmallestDegree`,
+and `SimpleGraph.distEven` verbatim from `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`
 and `FormalConjecturesForMathlib/Combinatorics/SimpleGraph/VertexDistance.lean` in
-`google-deepmind/formal-conjectures` (commit `599cfdfc8758de33186b134b3da34563305b7e9c`).
+`google-deepmind/formal-conjectures` (commit `599cfdfc8758de33186b134b3da34563305b7e9c`)
+into a standalone Palomar `Challenge` interface targeting `FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean`
+with 26 newly authored partial theorem statements.
 -/
 module
 

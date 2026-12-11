@@ -7,7 +7,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 297,
+      "line": 299,
       "kind": "junk_value_api",
       "declaration": "Wow189Traceability.components_after_deletion",
       "api": "Nat.card",
@@ -22,7 +22,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 124,
+      "line": 126,
       "kind": "division_operator",
       "declaration": "Wow189Traceability.conjecture189_of_order_and_second_degree",
       "snippet": "min G.minDegree ((G.secondSmallestDegree + 1) / 2)) :",
@@ -37,7 +37,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 314,
+      "line": 316,
       "kind": "junk_value_api",
       "declaration": "Wow189Traceability.distance_le_four_of_second_degree_le_eight",
       "api": "Nat.card",
@@ -52,7 +52,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 244,
+      "line": 246,
       "kind": "division_operator",
       "declaration": "Wow189Traceability.longer_path_of_small_exterior_component",
       "snippet": "(size : C.card ≤ (G.secondSmallestDegree + 1) / 2 ∨",
@@ -67,7 +67,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 304,
+      "line": 306,
       "kind": "junk_value_api",
       "declaration": "Wow189Traceability.traceable_of_cut_vertex",
       "api": "Nat.card",
@@ -1553,7 +1553,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "Wow189Traceability/Sanity.lean",
   "source_files": 131,
-  "sources_sha256": "90a425d63bbdebf6d32e370c0c639b4f4c0d6cfd7eecba548061cbed845ea2fc",
+  "sources_sha256": "cdf6acc03b348dd5e95902e5965734af207a1ce09e85124111fb423771efedd4",
   "per_file_sha256": {
     "Wow189Traceability.lean": "07fd92dc851a8627674ba62a5ebb4050afbd5c876aeb794c5458898955a23612",
     "Wow189Traceability/Cases/C01.lean": "ee73c29f8cbd63cdc84a027bfb718a71074d9b64fe39974bd65942035a9703cf",
@@ -1650,7 +1650,7 @@
     "Wow189Traceability/Core/M066.lean": "e5805616cf688f377771c72da4113c8f9d6b2431746d080ee0698576d8d93e2b",
     "Wow189Traceability/Core/M067.lean": "dfe7c43cf65e9cbd8cd7665a43aab6c6e0f662ca325332abfcb29442e1bd63da",
     "Wow189Traceability/Core/M068.lean": "91b94665c9ecee8a65762aeb15b1fe671a929dff69bf15e43965c6779dcdd1fe",
-    "Wow189Traceability/Defs.lean": "ef849e2d66cd5de9525c95dcfb8cbec0ebde0617a2f09c11db7a844a0d1a0eaf",
+    "Wow189Traceability/Defs.lean": "edb93fa99709de46b3db897151a1637c9d65c829f47b1c0f97e44709e1b68fde",
     "Wow189Traceability/Geodesic/Ledger.lean": "d30c918a4d3664b65cd27f2900642193c1ef4f025a23965f5f7e55de11e550aa",
     "Wow189Traceability/Geodesic/M001.lean": "1cfb9dd3c8acf07eac8ce662deb8b26fb67a2bb0b4037a285cdd6863a5aa24dc",
     "Wow189Traceability/Geodesic/M002.lean": "f1beb337ddfb20ff95b19ec8650855b29dc67bf9aa2adeff3a79470096799307",
@@ -1784,7 +1784,7 @@
     "Wow189Traceability/Core/M066.lean": "e5805616cf688f377771c72da4113c8f9d6b2431746d080ee0698576d8d93e2b",
     "Wow189Traceability/Core/M067.lean": "dfe7c43cf65e9cbd8cd7665a43aab6c6e0f662ca325332abfcb29442e1bd63da",
     "Wow189Traceability/Core/M068.lean": "91b94665c9ecee8a65762aeb15b1fe671a929dff69bf15e43965c6779dcdd1fe",
-    "Wow189Traceability/Defs.lean": "ef849e2d66cd5de9525c95dcfb8cbec0ebde0617a2f09c11db7a844a0d1a0eaf",
+    "Wow189Traceability/Defs.lean": "edb93fa99709de46b3db897151a1637c9d65c829f47b1c0f97e44709e1b68fde",
     "Wow189Traceability/Geodesic/Ledger.lean": "d30c918a4d3664b65cd27f2900642193c1ef4f025a23965f5f7e55de11e550aa",
     "Wow189Traceability/Geodesic/M001.lean": "1cfb9dd3c8acf07eac8ce662deb8b26fb67a2bb0b4037a285cdd6863a5aa24dc",
     "Wow189Traceability/Geodesic/M002.lean": "f1beb337ddfb20ff95b19ec8650855b29dc67bf9aa2adeff3a79470096799307",
