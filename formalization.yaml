@@ -169,7 +169,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Verified by a full-kernel Lean 4.35 build of Wow189Traceability/Verify.lean (299 explicitly listed declarations; 26 compared theorems in comparator.json; 50 theorems in Sanity.lean: 26 non-vacuity witnesses, 20 positive tests, and 4 negative tests; recorded in Wow189Traceability/receipt.json). An automated static statement-fidelity assessment, recorded in Wow189Traceability/fidelity.json, compared the 26 formal theorem statements and the shared definitions against the informal mathematical statements using a back-translation of each formal statement and recorded sign-offs on the domain guards. Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "Verified by a full-kernel Lean 4.35 build of Wow189Traceability/Verify.lean (299 explicitly listed declarations; 26 compared theorems in comparator.json; 50 theorems in Sanity.lean: 26 hypothesis-satisfiability witnesses, 20 positive tests, and 4 negative tests; recorded in Wow189Traceability/receipt.json). An automated static statement-fidelity assessment, recorded in Wow189Traceability/fidelity.json, compared the 26 formal theorem statements and the shared definitions against the informal mathematical statements using a back-translation of each formal statement and recorded sign-offs on the domain guards. Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "Wow189Traceability"
