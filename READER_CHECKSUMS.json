@@ -1,13 +1,13 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "7a99d5f5ed04027085982e379f72dde30bc9a78db4c3cd61ab103389ccc1f853",
-      "source_lines": 28,
-      "reader_sha256": "cef3c196ba0bef0dd0d5a888e5b8c12aa005849609683678b71843a96e88d2d8",
-      "reader_lines": 78,
+      "path": "CITATION.cff",
+      "source_sha256": "f39f68a58bda74e71586819095481edc9a5d66e87c6d49f3a969c2f65b1cb817",
+      "source_lines": 10,
+      "reader_sha256": "336797846d4efe6ab512cecc03b799e33f1128d98605b63ea6f71b84d50527ee",
+      "reader_lines": 11,
       "summary": "standalone reader metadata export"
     },
     {
@@ -18,15 +18,167 @@
       "reader_lines": 356,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "1ce8b80fdc38d082aaff8b3a9f45129c8a2b7dd29795cb8af25ca06975c56462",
-      "dossier_code_sha256": "ca057e856da04d9b37c565e20902f2644defda338624d9debcd3c06c5b3d749a"
+      "dossier_code_sha256": "9ea732785ee4cb1a3f2a75f83b3ed51be830c63271e7d20eed874c15d31259e5",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "README.md",
-      "source_sha256": "f30d9d1f930df830346bb432c2622c0ce7caef504c3539d57812bdb23ca22225",
-      "source_lines": 44,
-      "reader_sha256": "74ef75b3087274fdf66e46c98a3b758ee849271328b1cf39bb1a2b2914ef37cc",
-      "reader_lines": 61,
-      "summary": "standalone reader metadata export; reader checksum note added"
+      "source_sha256": "2ba3a016b9f9186fdcf15f6dc0104c4657a63bd3c5fa9978d9374e53a7fbc928",
+      "source_lines": 60,
+      "reader_sha256": "7f5ece37c10d00fe9628708c4bf0767dd656cfda1c3d782a8962005667a54304",
+      "reader_lines": 62,
+      "summary": "reader checksum note added"
     },
     {
       "path": "Wow189Traceability/Cases/C12.lean",
@@ -36,7 +188,24 @@
       "reader_lines": 331,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "5138fa25bc638d87298a8dbe6c5d2fc7abf269f76218353d49f260e804597ded",
-      "dossier_code_sha256": "c869e1b5f48ace4bca2c83744868c7f1798223055554c344a5e44b74a78d87a1",
+      "dossier_code_sha256": "37be58657720dcd35050bd8b6d5729f9ad2a404d87c6739e7730bff6d69c45af",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ]
+      ],
       "dossier_sha256s": [
         "5138fa25bc638d87298a8dbe6c5d2fc7abf269f76218353d49f260e804597ded",
         "6401b44293236e5d73317bc53a4a7e4a6bb77bd67d8d0b8b777115996daf07d1"
@@ -50,7 +219,19 @@
       "reader_lines": 188,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "045f7ac6cdfc98e6b3505f374957fc423ed36d0f0addf89c3969bc38c37c6470",
-      "dossier_code_sha256": "d9c9e13cf9631b5b1b746f014d197317e7573a23baae321aff0188ce1b1afd4b"
+      "dossier_code_sha256": "a1bf33d1b70db522f962e7db03c652e5aeb315adf6642ef3e515489190877e59",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Cases/C25.lean",
@@ -60,7 +241,59 @@
       "reader_lines": 239,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "7b990550a4944e0e365c2d5782501f908168301fa568fe982dd99d4e4e4dce1c",
-      "dossier_code_sha256": "560e7da56d6864ff7d5a5a8e7a10f68855f4682d76152882ebc503a9b5486a35"
+      "dossier_code_sha256": "ded48c857c614930162959c06ed601325af0f222c6968174cf1d634c526e6ea0",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "mod_doc"
+        ],
+        [
+          179,
+          false,
+          "mod_doc"
+        ],
+        [
+          179,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M004.lean",
@@ -70,7 +303,34 @@
       "reader_lines": 571,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "8acff2a32b7b3520b3783c3b32fc06350d5a7851b297a17020b296b42fde7093",
-      "dossier_code_sha256": "00bac82a1e6991c35db121a0f2b9537dab6d0c795dfa476b7ee7db6d32f670f9"
+      "dossier_code_sha256": "37fa4d7c2ba9fb405bfbac62e70664236340f2d2cf4538641a6d38e280cbacd3",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M014.lean",
@@ -80,7 +340,39 @@
       "reader_lines": 342,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "f993a6abb715fa29b7b4188cb7dfb42872a721e7bb9d4805a193a9588a631304",
-      "dossier_code_sha256": "4742265e1dd2dca1bcb9edfae3f6be5e3467d4564a99bbfe00d10aa1733f1d0c"
+      "dossier_code_sha256": "6ad40211a6dbe901c242e5fe6b2b0549dbb5630d031a9b2b4b1852721ad0cea3",
+      "dossier_doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M017.lean",
@@ -90,7 +382,19 @@
       "reader_lines": 801,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "3cda59165bc1016ad9c7cca88311f63b12e5edccec533cfafd4f1ac87a5716c3",
-      "dossier_code_sha256": "a9b43d90dc204c0ce502f77baab938e4ceb0fee890f792879781e4517575583e"
+      "dossier_code_sha256": "a0fd4bd1e2a64a7b149e910aa5a024e4878b97dda4945691406cbba903a8c797",
+      "dossier_doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M031.lean",
@@ -100,7 +404,34 @@
       "reader_lines": 133,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "fc7a1e47fdd338e311641df4beca21badc29a77b2db0559cbcb44ffa2e90e9a5",
-      "dossier_code_sha256": "636273493a44c0f892ffc032decaf055237e3058df42d009ef1abe32f5a8eb12"
+      "dossier_code_sha256": "c64078387f8881f02ecbaef1e75d1c39b51a10a66987ba9a4e5e854ae913ea51",
+      "dossier_doc_slots": [
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M044.lean",
@@ -110,7 +441,34 @@
       "reader_lines": 128,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "a43917fec037251bd25e77c6d917e1e9ba786bd7953a145e7886c48d7d589038",
-      "dossier_code_sha256": "8f3bb7487e11141ed21284e1ad46fd646a492191309a59e536e663a8775768be"
+      "dossier_code_sha256": "a889712d3e750182dfd3105c5f3244542912d38568a056a38ed035427b5e9c7f",
+      "dossier_doc_slots": [
+        [
+          47,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M055.lean",
@@ -120,7 +478,24 @@
       "reader_lines": 144,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "88f2b8ae0be492f186413c64e1227d94ef59480edabd73157db2c1cbb559e50a",
-      "dossier_code_sha256": "c7ebdfcc8eaf312590118562b31e7461a942e5fd03ffbf7391a84460f092a0f9"
+      "dossier_code_sha256": "93740a2f4d175eda5534987642b5beb86926d19f956b087e47afd0d96d529fc5",
+      "dossier_doc_slots": [
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Core/M057.lean",
@@ -130,7 +505,29 @@
       "reader_lines": 173,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "f1e7b9843cc5fa5049df3e841a156c8ffb13a72b94902c4132e7f1c80b644199",
-      "dossier_code_sha256": "2a92ec49fc4e5b26c525f389c3663546f9e84246d6c405a5f1b2990099cbd055"
+      "dossier_code_sha256": "dbc5a34ad8cef2615110e3f8c5cf098e100fa4d13c2b9a3b5a22e0801d76d734",
+      "dossier_doc_slots": [
+        [
+          60,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Defs.lean",
@@ -140,7 +537,29 @@
       "reader_lines": 47,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "2a41c778da98743547e763bb08f368cdfc78e594eaab44d337f83d92971cd6bb",
-      "dossier_code_sha256": "06f84ba29ec4af7caa949b0fac629085ac3fd1eb01e2ab68e82bb936dfab45aa"
+      "dossier_code_sha256": "8488a8d3a1e45edcc09270171671f7f31d8f9489791bc8e8653ca5e75f0e00f4",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Geodesic/M002.lean",
@@ -150,7 +569,24 @@
       "reader_lines": 329,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "4ad4f118295a87f6f3c511b3a047b2da847c6c9553a8e30b1b7dca7a0c2a0b94",
-      "dossier_code_sha256": "d4cfe3d0a2404f27a59c0ace665e64fd22b186196be2a251fc2c8da32fc3c973"
+      "dossier_code_sha256": "783c772328d356b63ea5bf3df732ba09e549a33f9a41b4c135d79947f9baa52a",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Geodesic/M004.lean",
@@ -160,7 +596,34 @@
       "reader_lines": 82,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "92a9f6b15d79280b073a9ac7a63be9fcdd3c1ea00ad67a68d33485ad374c4f88",
-      "dossier_code_sha256": "a6d0d7579a7fab7436c87fa3497b1330f0892ca9fa7da42a6c6e305132bc7a3b"
+      "dossier_code_sha256": "7852289087f7462d51996dfbdcc37f7b146b6b32e4a243056911fad559662b85",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/Verify.lean",
@@ -170,7 +633,14 @@
       "reader_lines": 310,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "0ea3c02208fbcd15f42121be05acadeedc02a6bc59bde96437680afd00c252aa",
-      "dossier_code_sha256": "f2dd16bfafeaac2cdcd11e902487cf34186eb46e8d688c042d2f41e457572acf"
+      "dossier_code_sha256": "d3cd472d85abab28c5d750e266ecc4fc22a8afd3f1987e4c96c0c36f67ad9083",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "Wow189Traceability/fidelity.json",
@@ -190,18 +660,11 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c29af67521d9c7d40e3724293616d2753885d548dbfd78a13556777c9b6e724c",
-      "source_lines": 228,
-      "reader_sha256": "374e51010126bc5734220419f659c84c819412ba0c8f9ef13c5b01abd5ae8012",
-      "reader_lines": 228,
+      "source_sha256": "95580429b154268f77b21ae0bc6fc6451facea7d6c88e1bc942254a6bcb91e39",
+      "source_lines": 234,
+      "reader_sha256": "aacb1c3186cd1121e3bd5c0cbb0b0017ab7b15b2f8470e777d1300931d3c4478",
+      "reader_lines": 234,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "f39f68a58bda74e71586819095481edc9a5d66e87c6d49f3a969c2f65b1cb817",
-      "source_lines": 10,
-      "reader_sha256": "336797846d4efe6ab512cecc03b799e33f1128d98605b63ea6f71b84d50527ee",
-      "reader_lines": 11
     }
   ]
 }

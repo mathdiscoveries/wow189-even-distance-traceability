@@ -6,7 +6,7 @@
     }
   ],
   "title": "Partial Results on DeLaVina WOWII Conjecture 189",
-  "description": "Lean 4 + Mathlib formalization of 26 partial results (T1-T24, T26, T27; label 25 unused) toward DeLaVina's open Written on the Wall II Conjecture 189 (wow189-even-distance-traceability; 299 explicitly listed declarations in Verify.lean, 50 theorems in Sanity.lean; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library, while Challenge.lean holds the 26 intentional Palomar Comparator sorry placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/wow189-even-distance-traceability",
+  "description": "Lean 4 + Mathlib formalization of 26 partial results (T1-T24, T26, T27; label 25 unused) toward DeLaVina's Written on the Wall II Conjecture 189 (wow189-even-distance-traceability; 299 explicitly listed declarations in Verify.lean, 50 theorems in Sanity.lean; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library, while Challenge.lean holds the 26 intentional Palomar Comparator sorry placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/wow189-even-distance-traceability",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
