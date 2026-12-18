@@ -3,7 +3,7 @@
   "target": "Wow189Traceability",
   "spec_module": "Challenge",
   "discipline": "pure-math",
-  "sources_sha256": "2c160adcba5f52f9a2f6cffdeddf679667dea7ee39e4c8ec375e3ffb47ab8108",
+  "sources_sha256": "e96c3c2ab13d886fd47203c330dd8d3dc4270efcace86f978f9f2415012ec596",
   "verdict": "PASS",
   "blocking_reds": 0,
   "claims": [
@@ -335,7 +335,7 @@
   ],
   "external_hypotheses": [],
   "scope": {
-    "summary": "The comparison covers 26 compared theorems, 3 definitions, 3 domain-model checks, 5 footgun sign-offs, and 26 kernel-bound non-vacuity witnesses. Theorems T1–T24, T26 and T27 match the ledger on finite connected simple graphs of order at least two satisfying the even-distance bound. The general conjecture remains open (the informal claim ledger, README.md, formalization.yaml).",
+    "summary": "The comparison covers 26 compared theorems, 3 definitions, 3 domain-model checks, 5 footgun sign-offs, and 26 kernel-bound hypothesis-satisfiability witnesses. Theorems T1–T24, T26 and T27 match the ledger on finite connected simple graphs of order at least two satisfying the even-distance bound. The general conjecture is tagged research open upstream; a Lean 4 proof posted on 2026-11-28 as open-math-agents PR #34187 is unmerged and unrefereed.",
     "disclosures": [
       "The computation ban was observed. Evidence consists of staged text, digests and supplied proof-receipt fields. No graph search, enumeration, simulation, numerical experiment or arithmetic replay was performed.",
       "Lean was neither built nor run during this audit. Kernel status and witness bindings are attributed to receipt.json, mode static_preflight_over_prior_kernel_receipt."

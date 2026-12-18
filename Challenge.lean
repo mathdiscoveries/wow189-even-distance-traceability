@@ -22,7 +22,9 @@ public import Mathlib
 # Palomar Challenge: Partial Results on DeLaViña WOWII Conjecture 189 (`Wow189Traceability`)
 
 Statement-first specification for 26 verified partial results toward DeLaViña's
-Written on the Wall II Conjecture 189 (which remains open in general):
+Written on the Wall II Conjecture 189 (tagged research open upstream; a Lean 4
+proof posted on 2026-11-28 as open-math-agents PR #34187 is unmerged and
+unrefereed):
 if `G` is a finite connected simple graph on `n ≥ 2` vertices satisfying
 `max_v distEven(v) ≤ 1 + σ(G)`, where `distEven(v)` counts vertices at even
 distance from `v` (including `v` at distance `0`) and `σ(G)` is the

@@ -240,7 +240,7 @@ theorem sanity_neg_claw_violates_wow189 :
     Finset.le_max' _ _ (Finset.mem_image.mpr ⟨1, Finset.mem_univ _, rfl⟩)
   omega
 
-/-! ## Concrete graphs for the non-vacuity witnesses -/
+/-! ## Concrete graphs for the hypothesis-satisfiability witnesses -/
 
 /-- The path `0 - 1 - 2`. -/
 abbrev path3 : SimpleGraph (Fin 3) := SimpleGraph.fromRel fun i j => i.val + 1 = j.val
@@ -360,7 +360,7 @@ theorem cyc6_spec :
   exact (distEven_le_color_class (cycZ 6) hconn (fun a => decide (a.val % 2 = 0)) hcol v).trans
     (hcard v).le
 
-/-! ## Non-vacuity witnesses: one per compared theorem, of its exact `nonvacuity` type -/
+/-! ## Hypothesis-satisfiability witnesses: one per compared theorem, of its exact `nonvacuity` type -/
 
 theorem conjecture189_of_diam_le_two_nonvacuous :
     ∃ (α : Type) (_ : Fintype α) (_ : DecidableEq α) (_ : Nontrivial α) (G : SimpleGraph α)

@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`. In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -12,12 +12,12 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "66eb0afdd2fbcf9b3f6af0f722df728d143e7c8d84051eb5a76d357ec273ebeb",
-      "source_lines": 356,
-      "reader_sha256": "66eb0afdd2fbcf9b3f6af0f722df728d143e7c8d84051eb5a76d357ec273ebeb",
-      "reader_lines": 356,
+      "source_sha256": "e722d862f7002d17f1fd7c665b272c85cec75c25e30044f2cc260fe623fc2611",
+      "source_lines": 358,
+      "reader_sha256": "e722d862f7002d17f1fd7c665b272c85cec75c25e30044f2cc260fe623fc2611",
+      "reader_lines": 358,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "1ce8b80fdc38d082aaff8b3a9f45129c8a2b7dd29795cb8af25ca06975c56462",
+      "dossier_sha256": "66eb0afdd2fbcf9b3f6af0f722df728d143e7c8d84051eb5a76d357ec273ebeb",
       "dossier_code_sha256": "9ea732785ee4cb1a3f2a75f83b3ed51be830c63271e7d20eed874c15d31259e5",
       "dossier_doc_slots": [
         [
@@ -170,13 +170,17 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "66eb0afdd2fbcf9b3f6af0f722df728d143e7c8d84051eb5a76d357ec273ebeb",
+        "1ce8b80fdc38d082aaff8b3a9f45129c8a2b7dd29795cb8af25ca06975c56462"
       ]
     },
     {
       "path": "README.md",
-      "source_sha256": "2ba3a016b9f9186fdcf15f6dc0104c4657a63bd3c5fa9978d9374e53a7fbc928",
+      "source_sha256": "d788990444685e3ab1a29880e5f0514795e5e864c8b63ffa8e2ef1c4b469de2a",
       "source_lines": 60,
-      "reader_sha256": "7f5ece37c10d00fe9628708c4bf0767dd656cfda1c3d782a8962005667a54304",
+      "reader_sha256": "76cec83b791c9262e99c4b07d50ec03a3ab7e68d0841b63bd1c06be8fd737b5a",
       "reader_lines": 62,
       "summary": "reader checksum note added"
     },
@@ -626,6 +630,183 @@
       ]
     },
     {
+      "path": "Wow189Traceability/Sanity.lean",
+      "source_sha256": "3be607e484eba2ecae601f068abdf75d240a24e2144bc9200817a5de022b1ed1",
+      "source_lines": 743,
+      "reader_sha256": "3be607e484eba2ecae601f068abdf75d240a24e2144bc9200817a5de022b1ed1",
+      "reader_lines": 743,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7cd4d40c052bc361eaeb29e655331c76365d0eb37bbecfdd018a3f887bc84514",
+      "dossier_code_sha256": "9907d54e795278cc3950facf607a9242e2f5bdcfe1b0adbc29072eb152e97e0b",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "mod_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "Wow189Traceability/Verify.lean",
       "source_sha256": "68e63c0d949b3b2cb1e185646f95dea54efb40fcd80b2f6f60352dc07efd4ef7",
       "source_lines": 310,
@@ -644,25 +825,25 @@
     },
     {
       "path": "Wow189Traceability/fidelity.json",
-      "source_sha256": "2a020925e8ff1eee639b6f21faee1c90a731da99c6ed9bb7671b226f5c5725ee",
+      "source_sha256": "76f6dda3b53236aee9a79bd1ea1c3eafdd12aed0f992330bc2fb3f1fb8be8b6d",
       "source_lines": 396,
-      "reader_sha256": "3d41533584781c81a40e55dec10ec50745f93b75758bdba6305c9149809f92ef",
+      "reader_sha256": "c3b5a73eec667a24cff48a64bf99e4034a0a307f2ff1438b90c2e2189ccd5db9",
       "reader_lines": 344,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "Wow189Traceability/receipt.json",
-      "source_sha256": "f61f96a1a0dc6a4d10068d41b4c3be266b92bb1f278337f00dd0837cecc79cc4",
-      "source_lines": 5455,
-      "reader_sha256": "0a4ab019ac63318e04abd6509fe2e4f62a977a0ce8b57a278c421ad7ab9e46c4",
-      "reader_lines": 5393,
+      "source_sha256": "aa217fce9f82a28333c574ecdc42012fc375fa02c9df6a83c05e79ee42b34e63",
+      "source_lines": 5648,
+      "reader_sha256": "6e7753b1dc881d1657aeeac552f144c1d0a3deefc12c0e03f6e4187b75d225cc",
+      "reader_lines": 5394,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "95580429b154268f77b21ae0bc6fc6451facea7d6c88e1bc942254a6bcb91e39",
+      "source_sha256": "39b213acd248456e3628ed01fb5567c20fe5ad32bfe91be535367c6ea2f3fbfc",
       "source_lines": 234,
-      "reader_sha256": "aacb1c3186cd1121e3bd5c0cbb0b0017ab7b15b2f8470e777d1300931d3c4478",
+      "reader_sha256": "4455d5e29f7875d3dbd708677dd5f810ba87c67a6681e201c8039c105a273810",
       "reader_lines": 234,
       "summary": "standalone reader metadata export"
     }
