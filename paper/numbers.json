@@ -1,0 +1,1377 @@
+{
+  "checks": [
+    {
+      "detail": "12/12 satisfying benchmark graphs are traceable",
+      "name": "all_wow_benchmarks_traceable",
+      "ok": true
+    },
+    {
+      "detail": "Yes/No columns of tab:bench match computed flags",
+      "name": "bench_yes_no_columns",
+      "ok": true
+    },
+    {
+      "detail": "K_{1,3}: max_de=3 > 1+sigma=2",
+      "name": "claw_violates_wow189",
+      "ok": true
+    },
+    {
+      "detail": "K_{2,5}: max_de=5 > 1+sigma=3",
+      "name": "k25_violates_wow189",
+      "ok": true
+    },
+    {
+      "detail": "Q_3: n=8=2*3+2, partners=8/8",
+      "name": "q3_regular_boundary_antipodes",
+      "ok": true
+    },
+    {
+      "detail": "Crown5: n=10=2*4+2, partners=10/10",
+      "name": "crown5_regular_boundary_antipodes",
+      "ok": true
+    },
+    {
+      "detail": "Petersen: max_de=7 > 1+sigma=4",
+      "name": "petersen_violates_wow189",
+      "ok": true
+    },
+    {
+      "detail": "Diam4TwoConn: n=12, sigma=4, max_de=5, 2-conn=True",
+      "name": "diam4_witness_valid",
+      "ok": true
+    },
+    {
+      "detail": "C_14(1,6,7): n=14 > 2*sigma+3=13, rhs=14, max_de=5",
+      "name": "c14_strict_thm7_witness",
+      "ok": true
+    },
+    {
+      "detail": "C_14(1,6,7): diam=3",
+      "name": "c14_diam_at_least_3",
+      "ok": true
+    },
+    {
+      "detail": "C_14(1,6,7) has no cut vertex",
+      "name": "c14_two_connected",
+      "ok": true
+    },
+    {
+      "detail": "C_14(1,6,7): alpha=3 (Thm 6) and path 0..12 omitting 13 with 2*deg=10>5 (Thms 13, 14, 24)",
+      "name": "c14_extra_class_memberships",
+      "ok": true
+    },
+    {
+      "detail": "H_16: n=16=thm7_rhs=16, delta=sigma=6, de=7 all v, diam=3, kappa=4, alpha=7, cl_{n-1}=G (added=0, max_nonedge=14), EJ Thm B fails, explicit 16-path verified",
+      "name": "h16_section7_simultaneous_separation",
+      "ok": true
+    },
+    {
+      "detail": "Bag-0 edge mutant rejected; degree-sum mutant triggered 66 closure edges",
+      "name": "h16_negative_controls_rejected",
+      "ok": true
+    },
+    {
+      "detail": "11 classes, max n=7, all traceable",
+      "name": "c4_free_census_traceable",
+      "ok": true
+    },
+    {
+      "detail": "C_5: sigma=2, max_de=3",
+      "name": "c5_satisfies_wow189",
+      "ok": true
+    },
+    {
+      "detail": "C_6: sigma=2, max_de=3",
+      "name": "c6_satisfies_wow189",
+      "ok": true
+    },
+    {
+      "detail": "492/492 WOW189-satisfying connected labeled graphs (n<=5) are traceable",
+      "name": "exhaustive_n5_all_traceable",
+      "ok": true
+    },
+    {
+      "detail": "First strict sigma=5; gain at sigma=12 is +4",
+      "name": "thm7_strictly_extends_from_sigma5",
+      "ok": true
+    },
+    {
+      "detail": "k=3..6 bounds: 10, 18, 28, 40",
+      "name": "crit_plen_monotonic",
+      "ok": true
+    },
+    {
+      "detail": "No admissible profile violates a Thm 20/23 inequality",
+      "name": "pointwise_profiles_hold",
+      "ok": true
+    },
+    {
+      "detail": "Without the Case 1 exclusion exactly one profile fails",
+      "name": "thm20_case1_single_exception",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "c4_free_census_max_n",
+      "note": "input_param:max_order_for_c4_free_census (Theorem 4 forces n <= 9)",
+      "raw": "9"
+    },
+    {
+      "key": "exhaustive_max_n",
+      "note": "input_param:max_order_for_exhaustive_labeled_census",
+      "raw": "5"
+    },
+    {
+      "key": "threshold_max_sigma",
+      "note": "input_param:max_sigma_in_order_threshold_comparison",
+      "raw": "12"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "bench_blowup16_budget": {
+      "auxiliary": false,
+      "key": "bench_blowup16_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of Blowup16",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "bench_blowup16_diam": {
+      "auxiliary": false,
+      "key": "bench_blowup16_diam",
+      "note": "Table tab:bench: Diameter of Blowup16",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_blowup16_maxde": {
+      "auxiliary": false,
+      "key": "bench_blowup16_maxde",
+      "note": "Table tab:bench: Max dist_even of Blowup16",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "bench_blowup16_n": {
+      "auxiliary": false,
+      "key": "bench_blowup16_n",
+      "note": "Table tab:bench: Order of Blowup16",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "bench_blowup16_sigma": {
+      "auxiliary": false,
+      "key": "bench_blowup16_sigma",
+      "note": "Table tab:bench: Second-smallest degree of Blowup16",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bench_c14_167_budget": {
+      "auxiliary": false,
+      "key": "bench_c14_167_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of C14_167",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bench_c14_167_diam": {
+      "auxiliary": false,
+      "key": "bench_c14_167_diam",
+      "note": "Table tab:bench: Diameter of C14_167",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_c14_167_maxde": {
+      "auxiliary": false,
+      "key": "bench_c14_167_maxde",
+      "note": "Table tab:bench: Max dist_even of C14_167",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_c14_167_n": {
+      "auxiliary": false,
+      "key": "bench_c14_167_n",
+      "note": "Table tab:bench: Order of C14_167",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "bench_c14_167_sigma": {
+      "auxiliary": false,
+      "key": "bench_c14_167_sigma",
+      "note": "Table tab:bench: Second-smallest degree of C14_167",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_c5_budget": {
+      "auxiliary": false,
+      "key": "bench_c5_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of C5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_c5_diam": {
+      "auxiliary": false,
+      "key": "bench_c5_diam",
+      "note": "Table tab:bench: Diameter of C5",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_c5_maxde": {
+      "auxiliary": false,
+      "key": "bench_c5_maxde",
+      "note": "Table tab:bench: Max dist_even of C5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_c5_n": {
+      "auxiliary": false,
+      "key": "bench_c5_n",
+      "note": "Table tab:bench: Order of C5",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_c5_sigma": {
+      "auxiliary": false,
+      "key": "bench_c5_sigma",
+      "note": "Table tab:bench: Second-smallest degree of C5",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_c6_budget": {
+      "auxiliary": false,
+      "key": "bench_c6_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of C6",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_c6_diam": {
+      "auxiliary": false,
+      "key": "bench_c6_diam",
+      "note": "Table tab:bench: Diameter of C6",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_c6_maxde": {
+      "auxiliary": false,
+      "key": "bench_c6_maxde",
+      "note": "Table tab:bench: Max dist_even of C6",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_c6_n": {
+      "auxiliary": false,
+      "key": "bench_c6_n",
+      "note": "Table tab:bench: Order of C6",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bench_c6_sigma": {
+      "auxiliary": false,
+      "key": "bench_c6_sigma",
+      "note": "Table tab:bench: Second-smallest degree of C6",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_claw_budget": {
+      "auxiliary": false,
+      "key": "bench_claw_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of Claw",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_claw_diam": {
+      "auxiliary": false,
+      "key": "bench_claw_diam",
+      "note": "Table tab:bench: Diameter of Claw",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_claw_maxde": {
+      "auxiliary": false,
+      "key": "bench_claw_maxde",
+      "note": "Table tab:bench: Max dist_even of Claw",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_claw_n": {
+      "auxiliary": false,
+      "key": "bench_claw_n",
+      "note": "Table tab:bench: Order of Claw",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_claw_sigma": {
+      "auxiliary": false,
+      "key": "bench_claw_sigma",
+      "note": "Table tab:bench: Second-smallest degree of Claw",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bench_crown5_budget": {
+      "auxiliary": false,
+      "key": "bench_crown5_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of Crown5",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_crown5_diam": {
+      "auxiliary": false,
+      "key": "bench_crown5_diam",
+      "note": "Table tab:bench: Diameter of Crown5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_crown5_maxde": {
+      "auxiliary": false,
+      "key": "bench_crown5_maxde",
+      "note": "Table tab:bench: Max dist_even of Crown5",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_crown5_n": {
+      "auxiliary": false,
+      "key": "bench_crown5_n",
+      "note": "Table tab:bench: Order of Crown5",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "bench_crown5_sigma": {
+      "auxiliary": false,
+      "key": "bench_crown5_sigma",
+      "note": "Table tab:bench: Second-smallest degree of Crown5",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_diam4twoconn_budget": {
+      "auxiliary": false,
+      "key": "bench_diam4twoconn_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of Diam4TwoConn",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_diam4twoconn_diam": {
+      "auxiliary": false,
+      "key": "bench_diam4twoconn_diam",
+      "note": "Table tab:bench: Diameter of Diam4TwoConn",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_diam4twoconn_maxde": {
+      "auxiliary": false,
+      "key": "bench_diam4twoconn_maxde",
+      "note": "Table tab:bench: Max dist_even of Diam4TwoConn",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_diam4twoconn_n": {
+      "auxiliary": false,
+      "key": "bench_diam4twoconn_n",
+      "note": "Table tab:bench: Order of Diam4TwoConn",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "bench_diam4twoconn_sigma": {
+      "auxiliary": false,
+      "key": "bench_diam4twoconn_sigma",
+      "note": "Table tab:bench: Second-smallest degree of Diam4TwoConn",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_k25_budget": {
+      "auxiliary": false,
+      "key": "bench_k25_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of K25",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_k25_diam": {
+      "auxiliary": false,
+      "key": "bench_k25_diam",
+      "note": "Table tab:bench: Diameter of K25",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_k25_maxde": {
+      "auxiliary": false,
+      "key": "bench_k25_maxde",
+      "note": "Table tab:bench: Max dist_even of K25",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_k25_n": {
+      "auxiliary": false,
+      "key": "bench_k25_n",
+      "note": "Table tab:bench: Order of K25",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "bench_k25_sigma": {
+      "auxiliary": false,
+      "key": "bench_k25_sigma",
+      "note": "Table tab:bench: Second-smallest degree of K25",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_k2_budget": {
+      "auxiliary": false,
+      "key": "bench_k2_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of K2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_k2_diam": {
+      "auxiliary": false,
+      "key": "bench_k2_diam",
+      "note": "Table tab:bench: Diameter of K2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bench_k2_maxde": {
+      "auxiliary": false,
+      "key": "bench_k2_maxde",
+      "note": "Table tab:bench: Max dist_even of K2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bench_k2_n": {
+      "auxiliary": false,
+      "key": "bench_k2_n",
+      "note": "Table tab:bench: Order of K2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_k2_sigma": {
+      "auxiliary": false,
+      "key": "bench_k2_sigma",
+      "note": "Table tab:bench: Second-smallest degree of K2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bench_k33_budget": {
+      "auxiliary": false,
+      "key": "bench_k33_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of K33",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_k33_diam": {
+      "auxiliary": false,
+      "key": "bench_k33_diam",
+      "note": "Table tab:bench: Diameter of K33",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_k33_maxde": {
+      "auxiliary": false,
+      "key": "bench_k33_maxde",
+      "note": "Table tab:bench: Max dist_even of K33",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_k33_n": {
+      "auxiliary": false,
+      "key": "bench_k33_n",
+      "note": "Table tab:bench: Order of K33",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bench_k33_sigma": {
+      "auxiliary": false,
+      "key": "bench_k33_sigma",
+      "note": "Table tab:bench: Second-smallest degree of K33",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_p3_budget": {
+      "auxiliary": false,
+      "key": "bench_p3_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of P3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_p3_diam": {
+      "auxiliary": false,
+      "key": "bench_p3_diam",
+      "note": "Table tab:bench: Diameter of P3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_p3_maxde": {
+      "auxiliary": false,
+      "key": "bench_p3_maxde",
+      "note": "Table tab:bench: Max dist_even of P3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_p3_n": {
+      "auxiliary": false,
+      "key": "bench_p3_n",
+      "note": "Table tab:bench: Order of P3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_p3_sigma": {
+      "auxiliary": false,
+      "key": "bench_p3_sigma",
+      "note": "Table tab:bench: Second-smallest degree of P3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bench_petersen_budget": {
+      "auxiliary": false,
+      "key": "bench_petersen_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of Petersen",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_petersen_diam": {
+      "auxiliary": false,
+      "key": "bench_petersen_diam",
+      "note": "Table tab:bench: Diameter of Petersen",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_petersen_maxde": {
+      "auxiliary": false,
+      "key": "bench_petersen_maxde",
+      "note": "Table tab:bench: Max dist_even of Petersen",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "bench_petersen_n": {
+      "auxiliary": false,
+      "key": "bench_petersen_n",
+      "note": "Table tab:bench: Order of Petersen",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "bench_petersen_sigma": {
+      "auxiliary": false,
+      "key": "bench_petersen_sigma",
+      "note": "Table tab:bench: Second-smallest degree of Petersen",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_q3_budget": {
+      "auxiliary": false,
+      "key": "bench_q3_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of Q3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_q3_diam": {
+      "auxiliary": false,
+      "key": "bench_q3_diam",
+      "note": "Table tab:bench: Diameter of Q3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_q3_maxde": {
+      "auxiliary": false,
+      "key": "bench_q3_maxde",
+      "note": "Table tab:bench: Max dist_even of Q3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_q3_n": {
+      "auxiliary": false,
+      "key": "bench_q3_n",
+      "note": "Table tab:bench: Order of Q3",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "bench_q3_sigma": {
+      "auxiliary": false,
+      "key": "bench_q3_sigma",
+      "note": "Table tab:bench: Second-smallest degree of Q3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_twok4cut_budget": {
+      "auxiliary": false,
+      "key": "bench_twok4cut_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of TwoK4Cut",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_twok4cut_diam": {
+      "auxiliary": false,
+      "key": "bench_twok4cut_diam",
+      "note": "Table tab:bench: Diameter of TwoK4Cut",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_twok4cut_maxde": {
+      "auxiliary": false,
+      "key": "bench_twok4cut_maxde",
+      "note": "Table tab:bench: Max dist_even of TwoK4Cut",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_twok4cut_n": {
+      "auxiliary": false,
+      "key": "bench_twok4cut_n",
+      "note": "Table tab:bench: Order of TwoK4Cut",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "bench_twok4cut_sigma": {
+      "auxiliary": false,
+      "key": "bench_twok4cut_sigma",
+      "note": "Table tab:bench: Second-smallest degree of TwoK4Cut",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "bench_w4_budget": {
+      "auxiliary": false,
+      "key": "bench_w4_budget",
+      "note": "Table tab:bench: Budget 1 + sigma of W4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "bench_w4_diam": {
+      "auxiliary": false,
+      "key": "bench_w4_diam",
+      "note": "Table tab:bench: Diameter of W4",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_w4_maxde": {
+      "auxiliary": false,
+      "key": "bench_w4_maxde",
+      "note": "Table tab:bench: Max dist_even of W4",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bench_w4_n": {
+      "auxiliary": false,
+      "key": "bench_w4_n",
+      "note": "Table tab:bench: Order of W4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "bench_w4_sigma": {
+      "auxiliary": false,
+      "key": "bench_w4_sigma",
+      "note": "Table tab:bench: Second-smallest degree of W4",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "benchmark_count": {
+      "auxiliary": false,
+      "key": "benchmark_count",
+      "note": "Total concrete benchmark graphs evaluated from scratch",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "benchmark_violate_count": {
+      "auxiliary": false,
+      "key": "benchmark_violate_count",
+      "note": "Benchmark graphs violating max dist_even <= 1 + sigma",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "benchmark_wow_count": {
+      "auxiliary": false,
+      "key": "benchmark_wow_count",
+      "note": "Benchmark graphs satisfying max dist_even <= 1 + sigma",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "c14_diam": {
+      "auxiliary": false,
+      "key": "c14_diam",
+      "note": "Diameter of C_14(1,6,7)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "c14_max_de": {
+      "auxiliary": false,
+      "key": "c14_max_de",
+      "note": "Max dist_even of C_14(1,6,7)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "c14_n": {
+      "auxiliary": false,
+      "key": "c14_n",
+      "note": "Order of strict Theorem 7 witness circulant C_14(1,6,7)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "c14_sigma": {
+      "auxiliary": false,
+      "key": "c14_sigma",
+      "note": "Degree (delta = sigma) of C_14(1,6,7)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "c4_free_census_max_n": {
+      "auxiliary": false,
+      "key": "c4_free_census_max_n",
+      "note": "input_param:max_order_for_c4_free_census (Theorem 4 forces n <= 9)",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "c4_free_class_count": {
+      "auxiliary": false,
+      "key": "c4_free_class_count",
+      "note": "Connected C_4-free isomorphism classes on 2 <= n <= 9 satisfying (1.3)",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "c4_free_max_n": {
+      "auxiliary": false,
+      "key": "c4_free_max_n",
+      "note": "Largest order among C_4-free classes satisfying (1.3)",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "c5_max_de": {
+      "auxiliary": false,
+      "key": "c5_max_de",
+      "note": "Max dist_even of C_5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "c6_max_de": {
+      "auxiliary": false,
+      "key": "c6_max_de",
+      "note": "Max dist_even of C_6",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "crit_plen_k3": {
+      "auxiliary": false,
+      "key": "crit_plen_k3",
+      "note": "Theorem 18 quadratic path-length lower bound k^2+k-2 at k=3 (sigma=4)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "crit_plen_k4": {
+      "auxiliary": false,
+      "key": "crit_plen_k4",
+      "note": "Theorem 18 quadratic path-length lower bound k^2+k-2 at k=4 (sigma=6)",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "crit_plen_k5": {
+      "auxiliary": false,
+      "key": "crit_plen_k5",
+      "note": "Theorem 18 quadratic path-length lower bound k^2+k-2 at k=5 (sigma=8)",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "crit_plen_k6": {
+      "auxiliary": false,
+      "key": "crit_plen_k6",
+      "note": "Theorem 18 quadratic path-length lower bound k^2+k-2 at k=6 (sigma=10)",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "crown5_max_de": {
+      "auxiliary": false,
+      "key": "crown5_max_de",
+      "note": "Max dist_even of K_{5,5}-M",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "crown5_n": {
+      "auxiliary": false,
+      "key": "crown5_n",
+      "note": "Order of crown graph K_{5,5}-M",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "crown5_partners": {
+      "auxiliary": false,
+      "key": "crown5_partners",
+      "note": "Vertices of K_{5,5}-M with antipodal complementary ball",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "crown5_sigma": {
+      "auxiliary": false,
+      "key": "crown5_sigma",
+      "note": "Second-smallest degree of K_{5,5}-M",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "diam4_witness_diam": {
+      "auxiliary": false,
+      "key": "diam4_witness_diam",
+      "note": "Diameter of 2-connected witness",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "diam4_witness_max_de": {
+      "auxiliary": false,
+      "key": "diam4_witness_max_de",
+      "note": "Max dist_even of diam=4 witness",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "diam4_witness_n": {
+      "auxiliary": false,
+      "key": "diam4_witness_n",
+      "note": "Order of 2-connected diam=4 WOW189 witness",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "diam4_witness_sigma": {
+      "auxiliary": false,
+      "key": "diam4_witness_sigma",
+      "note": "Second-smallest degree of diam=4 witness",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "ej_at_sigma12": {
+      "auxiliary": false,
+      "key": "ej_at_sigma12",
+      "note": "Easwar-Johari combined bound 2*sigma+3 at sigma=12",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "ej_at_sigma5": {
+      "auxiliary": false,
+      "key": "ej_at_sigma5",
+      "note": "Easwar-Johari combined bound 2*sigma+3 at sigma=5",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "exhaustive_connected_count": {
+      "auxiliary": false,
+      "key": "exhaustive_connected_count",
+      "note": "Total connected labeled graphs on 2 <= n <= 5",
+      "ratio": null,
+      "raw": "771",
+      "tex": "771",
+      "word": "seven hundred seventy-one"
+    },
+    "exhaustive_max_n": {
+      "auxiliary": false,
+      "key": "exhaustive_max_n",
+      "note": "input_param:max_order_for_exhaustive_labeled_census",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "exhaustive_wow_count": {
+      "auxiliary": false,
+      "key": "exhaustive_wow_count",
+      "note": "Connected labeled graphs on 2 <= n <= 5 satisfying WOW189",
+      "ratio": null,
+      "raw": "492",
+      "tex": "492",
+      "word": "four hundred ninety-two"
+    },
+    "exhaustive_wow_traceable": {
+      "auxiliary": false,
+      "key": "exhaustive_wow_traceable",
+      "note": "Traceable graphs among WOW189-satisfying connected labeled graphs on 2 <= n <= 5",
+      "ratio": null,
+      "raw": "492",
+      "tex": "492",
+      "word": "four hundred ninety-two"
+    },
+    "petersen_max_de": {
+      "auxiliary": false,
+      "key": "petersen_max_de",
+      "note": "Max dist_even of Petersen graph",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "petersen_n": {
+      "auxiliary": false,
+      "key": "petersen_n",
+      "note": "Order of Petersen graph",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "petersen_sigma": {
+      "auxiliary": false,
+      "key": "petersen_sigma",
+      "note": "Second-smallest degree of Petersen graph",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "prof_thm20_case1_count": {
+      "auxiliary": false,
+      "key": "prof_thm20_case1_count",
+      "note": "Admissible distance profiles for thm20_case1",
+      "ratio": null,
+      "raw": "98",
+      "tex": "98",
+      "word": "ninety-eight"
+    },
+    "prof_thm20_case1_tight": {
+      "auxiliary": false,
+      "key": "prof_thm20_case1_tight",
+      "note": "Admissible profiles with lhs == rhs > 0 for thm20_case1",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "prof_thm20_case2_count": {
+      "auxiliary": false,
+      "key": "prof_thm20_case2_count",
+      "note": "Admissible distance profiles for thm20_case2",
+      "ratio": null,
+      "raw": "1006",
+      "tex": "1006",
+      "word": "one thousand six"
+    },
+    "prof_thm20_case2_tight": {
+      "auxiliary": false,
+      "key": "prof_thm20_case2_tight",
+      "note": "Admissible profiles with lhs == rhs > 0 for thm20_case2",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "prof_thm23_far_count": {
+      "auxiliary": false,
+      "key": "prof_thm23_far_count",
+      "note": "Admissible distance profiles for thm23_far",
+      "ratio": null,
+      "raw": "3173",
+      "tex": "3173",
+      "word": "three thousand one hundred seventy-three"
+    },
+    "prof_thm23_far_tight": {
+      "auxiliary": false,
+      "key": "prof_thm23_far_tight",
+      "note": "Admissible profiles with lhs == rhs > 0 for thm23_far",
+      "ratio": null,
+      "raw": "222",
+      "tex": "222",
+      "word": "two hundred twenty-two"
+    },
+    "prof_thm23_near_count": {
+      "auxiliary": false,
+      "key": "prof_thm23_near_count",
+      "note": "Admissible distance profiles for thm23_near",
+      "ratio": null,
+      "raw": "1690",
+      "tex": "1690",
+      "word": "one thousand six hundred ninety"
+    },
+    "prof_thm23_near_tight": {
+      "auxiliary": false,
+      "key": "prof_thm23_near_tight",
+      "note": "Admissible profiles with lhs == rhs > 0 for thm23_near",
+      "ratio": null,
+      "raw": "150",
+      "tex": "150",
+      "word": "one hundred fifty"
+    },
+    "prof_thm23_witness_count": {
+      "auxiliary": false,
+      "key": "prof_thm23_witness_count",
+      "note": "Admissible distance profiles for thm23_witness",
+      "ratio": null,
+      "raw": "219",
+      "tex": "219",
+      "word": "two hundred nineteen"
+    },
+    "prof_thm23_witness_tight": {
+      "auxiliary": false,
+      "key": "prof_thm23_witness_tight",
+      "note": "Admissible profiles with lhs == rhs > 0 for thm23_witness",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "q3_max_de": {
+      "auxiliary": false,
+      "key": "q3_max_de",
+      "note": "Max dist_even of Q_3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "q3_n": {
+      "auxiliary": false,
+      "key": "q3_n",
+      "note": "Order of hypercube Q_3",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "q3_partners": {
+      "auxiliary": false,
+      "key": "q3_partners",
+      "note": "Vertices of Q_3 with antipodal complementary ball",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "q3_sigma": {
+      "auxiliary": false,
+      "key": "q3_sigma",
+      "note": "Second-smallest degree of Q_3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "thm7_at_sigma12": {
+      "auxiliary": false,
+      "key": "thm7_at_sigma12",
+      "note": "Thm 7 order bound at sigma=12, delta>=6",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "thm7_at_sigma5": {
+      "auxiliary": false,
+      "key": "thm7_at_sigma5",
+      "note": "Thm 7 order bound at sigma=5, delta>=3",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "thm7_first_strict_sigma": {
+      "auxiliary": false,
+      "key": "thm7_first_strict_sigma",
+      "note": "Smallest sigma where Thm 7 strictly exceeds Easwar-Johari 2*sigma+3 (for delta >= 3)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "thm7_gain_at_sigma12": {
+      "auxiliary": false,
+      "key": "thm7_gain_at_sigma12",
+      "note": "Strict order gain of Thm 7 over Easwar-Johari at sigma=12",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "threshold_max_sigma": {
+      "auxiliary": false,
+      "key": "threshold_max_sigma",
+      "note": "input_param:max_sigma_in_order_threshold_comparison",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "w16_alpha": {
+      "auxiliary": false,
+      "key": "w16_alpha",
+      "note": "Exact independence number alpha of H_16",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "w16_closure_added": {
+      "auxiliary": false,
+      "key": "w16_closure_added",
+      "note": "Edges added by Bondy-Chvatal (n-1)-closure on H_16",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "w16_de": {
+      "auxiliary": false,
+      "key": "w16_de",
+      "note": "Common even-distance count de(v) across all 16 vertices of H_16",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "w16_delta": {
+      "auxiliary": false,
+      "key": "w16_delta",
+      "note": "Minimum degree delta of H_16",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "w16_diam": {
+      "auxiliary": false,
+      "key": "w16_diam",
+      "note": "Diameter of H_16",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "w16_kappa": {
+      "auxiliary": false,
+      "key": "w16_kappa",
+      "note": "Exact vertex connectivity kappa of H_16",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "w16_max_dist3_sum": {
+      "auxiliary": false,
+      "key": "w16_max_dist3_sum",
+      "note": "Maximum distance>=3 degree sum of H_16 (< n - 2 = 14)",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "w16_max_nonedge_sum": {
+      "auxiliary": false,
+      "key": "w16_max_nonedge_sum",
+      "note": "Maximum nonedge degree sum of H_16 (< n - 1 = 15)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "w16_n": {
+      "auxiliary": false,
+      "key": "w16_n",
+      "note": "Order of Section 7 6-cycle blow-up witness H_16",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "w16_sigma": {
+      "auxiliary": false,
+      "key": "w16_sigma",
+      "note": "Second-smallest degree sigma of H_16",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "w16_thm7_rhs": {
+      "auxiliary": false,
+      "key": "w16_thm7_rhs",
+      "note": "Theorem 7 order bound 2*sigma + 1 + min(delta, ceil(sigma/2)) on H_16",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    }
+  }
+}
